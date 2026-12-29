@@ -19,9 +19,6 @@ keywords:
 
 Creating and managing complex diagrams can often lead to connectors that automatically reroute, sometimes disrupting the intended layout of your Visio diagrams. This tutorial addresses this common issue by demonstrating how to fix connector rerouting using Aspose.Diagram for Java.
 
-**Primary Keywords:** Aspose.Diagram Java  
-**Secondary Keywords:** Visio diagram, Connector reroute
-
 ### What You'll Learn
 - How to set up Aspose.Diagram for Java in your project.
 - Techniques to prevent connectors from automatically reshaping in a Visio diagram.

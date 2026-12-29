@@ -19,9 +19,6 @@ keywords:
 
 In today's fast-paced digital world, managing and automating document workflows is crucial for businesses aiming to enhance productivity. If you're dealing with complex diagrams in Microsoft Visio format, printing them programmatically can save significant time and effort. This tutorial introduces a powerful solution using Aspose.Diagram for Java—specifically focusing on loading and printing Visio diagrams.
 
-**Primary Keywords:** Aspose.Diagram Java  
-**Secondary Keywords:** Load Visio Diagram, Print Visio Diagram
-
 ### What You'll Learn:
 - How to set up Aspose.Diagram for Java in your project.
 - Loading a Visio diagram from a specified directory.
