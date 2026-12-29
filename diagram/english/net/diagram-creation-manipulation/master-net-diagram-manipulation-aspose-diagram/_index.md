@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master .NET Diagram Manipulation with Aspose.Diagram
 
 ### Introduction
@@ -259,7 +256,3 @@ Feel free to dive into the resources below for further learning and support!
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you're well on your way to mastering .NET diagram manipulation with Aspose.Diagram. Enjoy exploring all the possibilities it offers!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

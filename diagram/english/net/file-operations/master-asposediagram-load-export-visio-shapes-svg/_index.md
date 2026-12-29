@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram .NET: Loading and Exporting Visio Diagrams to SVG
 
 ## Introduction
@@ -185,7 +182,3 @@ You've now learned how to load a Visio diagram using Aspose.Diagram .NET and sel
 - **Support Forum:** [Aspose Support](https://forum.aspose.com/c/diagram/10)
 
 By following this comprehensive guide, you’re well-equipped to integrate Aspose.Diagram into your .NET projects and efficiently manage Visio documents. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

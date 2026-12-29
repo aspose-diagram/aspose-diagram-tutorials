@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram Java: Load and Parse Visio Diagrams
 
 ## Introduction
@@ -197,7 +194,3 @@ You've now mastered loading and parsing Visio files using Aspose.Diagram for Jav
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey to streamline Visio file processing with Aspose.Diagram for Java today!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

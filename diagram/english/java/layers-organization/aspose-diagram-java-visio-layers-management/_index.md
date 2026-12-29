@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram Java: Creating and Managing Layers in Visio
 
 ## Introduction
@@ -290,7 +287,3 @@ You've now mastered creating and managing layers in Visio using Aspose.Diagram f
 - [Aspose Community Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Happy coding, and may your diagrams be ever organized and efficient!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

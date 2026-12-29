@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Apply an Aspose.Diagram License in Java Using a File Path
 
 ## Introduction
@@ -178,7 +175,3 @@ Ready to put your new skills into practice? Implement these techniques in your n
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey with Aspose.Diagram for Java today and elevate your diagramming capabilities!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

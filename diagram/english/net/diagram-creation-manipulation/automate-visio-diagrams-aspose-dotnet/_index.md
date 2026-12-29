@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Automate Visio Diagrams in .NET Using Aspose.Diagram
 
 Creating and customizing Visio diagrams programmatically can streamline your workflow, especially if you're working on automating repetitive tasks or integrating Visio into larger systems. This tutorial will guide you through using the Aspose.Diagram for .NET library to automate Visio diagram creation and customization in a .NET environment. By leveraging Visio's Interop capabilities, we'll create a robust solution that allows you to generate Visio diagrams with ease.
@@ -325,7 +322,3 @@ We encourage you to try implementing these solutions within your own projects. F
 - [Aspose Documentation](https://docs.aspose.com/diagram/net/)
 - [Microsoft Visio Interop Documentation](https://learn.microsoft.com/en-us/office/client-developer/visio/how-to-programmatically-create-a-visio-document)
 - [Aspose Purchase and Licensing](https://purchase.aspose.com/buy)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

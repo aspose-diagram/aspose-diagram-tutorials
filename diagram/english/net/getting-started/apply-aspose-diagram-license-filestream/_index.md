@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Apply an Aspose.Diagram .NET License Using FileStream
 
 ## Introduction
@@ -175,7 +172,3 @@ A5: Minimal. However, always ensure proper resource management by disposing of s
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 This comprehensive guide should equip you with the knowledge to apply Aspose.Diagram licenses using FileStream in your .NET applications efficiently. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

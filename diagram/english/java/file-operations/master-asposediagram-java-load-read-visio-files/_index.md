@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram for Java: Loading and Reading Visio Diagrams
 
 In the modern world of digital documentation, Visio diagrams are a staple in business workflows, offering visual representations that enhance understanding and decision-making processes. However, extracting meaningful data from these diagrams programmatically can be challenging. This tutorial will guide you through using Aspose.Diagram for Java to load and read Visio files with ease, focusing on accessing pages and shapes within those documents.
@@ -193,7 +190,3 @@ We encourage you to try implementing these solutions in your projects and see ho
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By integrating these solutions into your Java applications, you can unlock powerful capabilities for managing and analyzing Visio diagrams. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

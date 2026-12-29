@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load a Visio Diagram from a VSD File and Retrieve Font Information Using Aspose.Diagram .NET
 
 ## Introduction
@@ -168,7 +165,3 @@ A5: Absolutely! Aspose.Diagram is compatible with various .NET frameworks includ
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 This comprehensive guide should equip you with the knowledge to handle Visio diagrams using Aspose.Diagram for .NET efficiently. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Edit Page-Level Comments in Visio Using Aspose.Diagram .NET
 
 ## Introduction
@@ -174,7 +171,3 @@ Editing page-level comments in Visio using Aspose.Diagram for .NET is a powerful
 - **Temporary License:** Apply for a temporary license here: [Get Temporary License](https://purchase.aspose.com/temporary-license/)
 
 By following this comprehensive guide, you should now be well-equipped to handle page-level comments in Visio files using Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

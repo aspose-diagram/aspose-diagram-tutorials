@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Convert Diagrams from VSD to SVG Using Aspose.Diagram Java
 
 ## Introduction
@@ -157,7 +154,3 @@ A5: Visit [Aspose Documentation](https://reference.aspose.com/diagram/java/) for
 - **Support Forum:** [Aspose Support Community](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you should now be equipped to convert your VSD files into SVG using Aspose.Diagram Java. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

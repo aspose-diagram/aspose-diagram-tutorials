@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Retrieving the Default Font Directory from a VSD File Using Aspose.Diagram .NET
 
 ## Introduction
@@ -155,7 +152,3 @@ A: Free trials allow you to test functionalities but may include watermarking or
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this comprehensive guide, you’ll be able to seamlessly integrate the retrieval of default font directories into your .NET applications using Aspose.Diagram. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

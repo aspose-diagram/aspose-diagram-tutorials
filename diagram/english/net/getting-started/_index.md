@@ -4,9 +4,7 @@ description: "Step-by-step tutorials for Aspose.Diagram installation, licensing,
 weight: 1
 url: "/net/getting-started/"
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Aspose.Diagram Getting Started Tutorials for .NET Developers
 
 Begin your journey with these essential Aspose.Diagram tutorials that walk you through installation, licensing configuration, and creating your first Visio diagrams in .NET. Our beginner-friendly guides demonstrate how to set up your development environment, initialize the Aspose.Diagram library, and perform fundamental diagram operations. Follow these tutorials to quickly master the basics and prepare for more advanced diagram automation tasks in your .NET applications.
@@ -27,7 +25,3 @@ Learn how to apply an Aspose.Diagram license using FileStream in your .NET appli
 - [Aspose.Diagram Forum](https://forum.aspose.com/c/diagram)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

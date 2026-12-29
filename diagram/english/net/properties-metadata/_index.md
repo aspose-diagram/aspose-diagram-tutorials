@@ -4,9 +4,7 @@ description: "Learn to work with diagram properties, shape properties, metadata,
 weight: 11
 url: "/net/properties-metadata/"
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Visio Properties and Metadata Tutorials for Aspose.Diagram .NET
 
 Our properties and metadata tutorials demonstrate how to manage diagram and shape information using Aspose.Diagram for .NET. These practical guides show you how to read and write diagram properties, access shape data, create custom properties, work with user-defined cells, and implement metadata management systems. Each tutorial includes working C# code examples for common property management scenarios, helping you build applications that maintain comprehensive information about your diagrams and their components.
@@ -39,7 +37,3 @@ Learn how to streamline Visio diagrams by removing hidden elements and exporting
 - [Aspose.Diagram Forum](https://forum.aspose.com/c/diagram)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

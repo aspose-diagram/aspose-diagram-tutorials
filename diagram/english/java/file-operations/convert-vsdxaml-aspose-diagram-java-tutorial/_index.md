@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram Java: Convert VSD to XAML
 
 ## Introduction
@@ -195,7 +192,3 @@ Try implementing this solution in your projects and see the benefits firsthand!
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 This tutorial provided a comprehensive guide to using Aspose.Diagram for Java to load and convert VSD files into XAML. By following these steps, you can efficiently integrate this functionality into your applications. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

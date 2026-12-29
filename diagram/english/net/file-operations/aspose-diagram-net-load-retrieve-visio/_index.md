@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Visio Diagrams with Aspose.Diagram .NET: Loading and Retrieving Pages
 
 ## Introduction
@@ -197,7 +194,3 @@ Explore further functionalities like editing diagrams or converting them to othe
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 With this comprehensive guide, you're well-equipped to leverage Aspose.Diagram for .NET in your projects. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

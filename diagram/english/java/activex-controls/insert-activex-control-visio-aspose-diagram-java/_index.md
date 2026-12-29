@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Insert an ActiveX Control into a Visio Diagram Using Aspose.Diagram Java
 
 ## Introduction
@@ -189,7 +186,3 @@ We encourage you to try implementing this solution in your projects. Don't hesit
 - **Support**: Join the discussion and seek help in the [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey to create interactive Visio diagrams today with Aspose.Diagram for Java!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

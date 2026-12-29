@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram .NET: Removing Hidden Information & Exporting Visio Diagrams
 
 ## Introduction
@@ -188,7 +185,3 @@ Ready to implement these optimizations in your projects? Try it out and see how 
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this comprehensive guide, you'll be well-equipped to optimize your Visio diagrams efficiently using Aspose.Diagram for .NET. Happy diagramming!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

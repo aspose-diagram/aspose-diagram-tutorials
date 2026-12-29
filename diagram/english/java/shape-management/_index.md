@@ -4,9 +4,7 @@ description: "Step-by-step tutorials for adding, modifying, positioning, and for
 weight: 4
 url: "/java/shape-management/"
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Visio Shape Management Tutorials for Aspose.Diagram Java
 
 Our shape management tutorials provide detailed guidance for working with shapes in Visio diagrams with Java. Follow these practical guides to learn how to add new shapes, modify existing ones, apply formatting and styles, handle shape positioning and rotation, and implement shape grouping and layering. These tutorials include complete Java code examples for common shape operations, helping you build applications that can precisely control diagram elements with professional results.
@@ -39,7 +37,3 @@ Learn how to rotate shapes in Microsoft Visio diagrams using the Aspose.Diagram 
 - [Aspose.Diagram Forum](https://forum.aspose.com/c/diagram)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Visio Diagram Manipulation with Aspose.Diagram .NET
 
 ## Introduction
@@ -185,7 +182,3 @@ You've now mastered the core functionalities of Aspose.Diagram for .NET, from lo
 - [Community Support](https://forum.aspose.com/c/diagram/10)
 
 Start your journey in Visio diagram automation today with Aspose.Diagram for .NET and unlock new levels of productivity!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

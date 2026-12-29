@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Save a Visio Diagram Using Aspose.Diagram Java: A Comprehensive Guide
 
 ## Introduction
@@ -189,7 +186,3 @@ Explore more features offered by Aspose.Diagram, such as diagram manipulation an
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this comprehensive guide, you'll be well-equipped to handle Visio diagrams programmatically in your Java applications. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

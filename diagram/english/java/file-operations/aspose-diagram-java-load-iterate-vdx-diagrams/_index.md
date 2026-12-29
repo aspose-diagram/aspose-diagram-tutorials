@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram for Java: Load and Iterate VDX Diagrams
 
 ## Introduction
@@ -168,7 +165,3 @@ A5: Yes, it's optimized for performance. However, consider resource management b
 - **Free Trial and Support**: Try Aspose.Diagram for free and seek support on their [Support Forum](https://forum.aspose.com/c/diagram/10).
 
 This comprehensive guide equips you with the knowledge to start leveraging Aspose.Diagram for Java in your projects, making diagram management a breeze. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

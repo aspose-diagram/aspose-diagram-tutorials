@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Insert Text into a Visio Page Using Aspose.Diagram .NET
 
 ## Introduction
@@ -173,7 +170,3 @@ Next steps include exploring more of Aspose.Diagram's features or integrating th
 - **Support Forum**: [Aspose Diagram Community](https://forum.aspose.com/c/diagram/10)
 
 Explore further and start implementing these solutions in your projects today!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

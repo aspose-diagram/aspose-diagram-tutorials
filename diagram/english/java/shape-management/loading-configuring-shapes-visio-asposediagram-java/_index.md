@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Configure Shapes in a Visio Diagram Using Aspose.Diagram for Java
 
 ## Introduction
@@ -198,7 +195,3 @@ You've now mastered loading and configuring shapes within Visio diagrams using A
 - **Support Forum:** [Ask Questions](https://forum.aspose.com/c/diagram/10)
 
 Feel free to explore these resources and reach out if you have further questions. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Extract Visio SolutionXML Elements Using Aspose.Diagram for .NET
 
 ## Introduction
@@ -155,7 +152,3 @@ As a next step, consider exploring more features offered by Aspose.Diagram or in
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 This guide should help you confidently extract and leverage SolutionXML elements in your Visio diagrams using Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

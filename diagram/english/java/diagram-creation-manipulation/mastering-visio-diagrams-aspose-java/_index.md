@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Visio Diagram Creation with Aspose.Diagram Java
 
 ## Introduction
@@ -168,7 +165,3 @@ Feel free to [download a temporary license](https://purchase.aspose.com/temporar
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 This comprehensive guide should equip you with the knowledge and skills to create Visio diagrams programmatically using Aspose.Diagram for Java. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

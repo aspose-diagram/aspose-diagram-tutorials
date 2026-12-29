@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Implement .NET Visio Automation: Save as PDF and VDX using Aspose.Diagram
 
 ## Introduction
@@ -216,7 +213,3 @@ A5: Yes, explore additional parameters in `ExportAsFixedFormat` method for detai
 - **Support Forum**: [Aspose Diagram Support](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey of Visio automation today and experience the efficiency it brings to your projects!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

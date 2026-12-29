@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Add a Custom SolutionXML Element to a Visio Diagram Using Aspose.Diagram .NET
 
 ## Introduction
@@ -168,7 +165,3 @@ To continue your journey, explore more features of the Aspose.Diagram library or
 - Temporary License: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 By following this guide, you'll be well-equipped to leverage the full potential of custom XML elements in your Visio diagrams using Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

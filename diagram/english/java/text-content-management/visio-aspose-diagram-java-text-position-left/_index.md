@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Visio Diagrams: Set Shape Text Position at Left Using Aspose.Diagram Java
 
 ## Introduction
@@ -186,7 +183,3 @@ Ready to dive deeper? Try implementing this solution in your projects and explor
 - **Temporary License**: Obtain a temporary license for evaluation purposes at [Aspose Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Embark on your journey to mastering Visio diagrams with Aspose.Diagram Java today!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

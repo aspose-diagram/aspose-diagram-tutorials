@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Apply Visio Theme Styles Using Aspose.Diagram in Java
 
 ## Introduction
@@ -217,7 +214,3 @@ In this tutorial, you've learned how to load, modify, and save Visio diagrams us
 - **Support**: [Aspose Forum for Diagram](https://forum.aspose.com/c/diagram/10)
 
 We hope this tutorial has been helpful. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

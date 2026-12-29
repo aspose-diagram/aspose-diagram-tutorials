@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram Java: Loading and Retrieving Font Information from Visio Files
 
 ## Introduction
@@ -196,7 +193,3 @@ A5: Yes, Aspose.Diagram supports both `.vsd` and `.vsdx` formats seamlessly.
 - **Support**: https://forum.aspose.com/c/diagram/10
 
 By following this guide, you're now equipped to handle Visio files with ease using Aspose.Diagram for Java. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

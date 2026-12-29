@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial: Optimize Visio Diagrams in Java with Aspose.Diagram
 
 ## Introduction
@@ -217,7 +214,3 @@ By following this guide, you've learned how to load, edit, and export Visio file
 - **Support Forum:** [Aspose Diagram Support](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you're now equipped to optimize your Visio diagrams using Aspose.Diagram for Java effectively. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

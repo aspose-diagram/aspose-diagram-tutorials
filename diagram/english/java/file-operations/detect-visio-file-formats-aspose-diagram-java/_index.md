@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Detect Visio File Formats Using Aspose.Diagram Java
 
 ## Introduction
@@ -172,7 +169,3 @@ Ready to try implementing this solution? Get started today and enhance your appl
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Explore these resources to deepen your understanding and further expand the capabilities of Aspose.Diagram in your Java applications. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

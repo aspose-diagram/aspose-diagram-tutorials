@@ -4,9 +4,7 @@ description: "Step-by-step tutorials for adding, managing, and working with hype
 weight: 13
 url: "/net/hyperlinks-navigation/"
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Visio Hyperlinks and Navigation Tutorials for Aspose.Diagram .NET
 
 Our hyperlinks and navigation tutorials show you how to create interactive Visio diagrams using Aspose.Diagram for .NET. These step-by-step guides demonstrate how to add hyperlinks to shapes, configure link targets, manage navigation behavior, and create interconnected diagram systems. Each tutorial includes practical C# code examples for common hyperlink scenarios, helping you build applications that produce interactive diagrams with enhanced navigation capabilities for better user experience.
@@ -27,7 +25,3 @@ Learn how to access and manage hyperlinks in Visio diagrams using Aspose.Diagram
 - [Aspose.Diagram Forum](https://forum.aspose.com/c/diagram)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Visio Diagrams: Load and Modify Text Position Using Aspose.Diagram Java
 
 In the world of diagramming, managing complex Visio files can be a real challenge—especially when you need to automate text position adjustments. This tutorial will guide you through using Aspose.Diagram for Java to effortlessly load an existing Visio diagram, modify the text position within shapes, and save your updated masterpiece. By following this step-by-step guide, you'll not only enhance your diagrams but also streamline your workflow.
@@ -167,7 +164,3 @@ To further enhance your skills, consider exploring more features offered by Aspo
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this comprehensive guide, you're well on your way to becoming proficient in manipulating Visio diagrams with Aspose.Diagram for Java. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

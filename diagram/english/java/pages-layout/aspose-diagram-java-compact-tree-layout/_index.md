@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Title: Mastering Aspose.Diagram Java: Load and Arrange Visio Diagrams in Compact Tree Style
 
 ## Introduction
@@ -197,7 +194,3 @@ To continue your journey with Aspose.Diagram, explore additional features like s
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Start experimenting with Aspose.Diagram for Java today to enhance your diagrammatic presentations!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

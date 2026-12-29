@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Initialize and Load a Visio Diagram Using Aspose.Diagram for Java
 
 ## Introduction
@@ -199,7 +196,3 @@ Ready to start implementing? Dive into the [Aspose Documentation](https://refere
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you can efficiently load and manipulate Visio diagrams in your Java applications using Aspose.Diagram. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

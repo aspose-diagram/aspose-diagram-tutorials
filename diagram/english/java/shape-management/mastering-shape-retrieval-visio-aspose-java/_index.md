@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Shape Retrieval in Visio Diagrams with Aspose.Diagram Java
 
 ## Introduction
@@ -210,7 +207,3 @@ A5: While capable, ensure the application is designed to handle asynchronous ope
 - **Free Trial**: Start with a free trial from [Aspose Free Trials](https://releases.aspose.com/diagram/java/).
 - **Temporary License**: Obtain a temporary license for extended testing at [Aspose Temporary Licenses](https://purchase.aspose.com/temporary-license/).
 - **Support**: Get help on the [Aspose Forum](https://forum.aspose.com/c/diagram/10).
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

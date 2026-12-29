@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Apply an Aspose.Diagram License Using FileInputStream in Java
 
 ## Introduction
@@ -207,7 +204,3 @@ Common issues include incorrect license paths and file format mismatches. Always
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 This comprehensive guide should help you seamlessly integrate and utilize Aspose.Diagram in your Java applications. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

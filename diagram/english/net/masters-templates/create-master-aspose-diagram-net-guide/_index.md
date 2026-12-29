@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create a Master from Scratch with Aspose.Diagram .NET: A Comprehensive Guide
 
 ## Introduction
@@ -230,7 +227,3 @@ Next steps include exploring more advanced features of Aspose.Diagram or integra
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey with Aspose.Diagram and transform how you handle diagrams in .NET!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

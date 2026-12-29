@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Title: Mastering Aspose.Diagram Java: Customize Visio Headers and Footers
 
 ## Introduction
@@ -214,7 +211,3 @@ Ready to take your Java Visio projects to the next level? Start implementing the
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this comprehensive guide, you're well-equipped to enhance your Visio documents programmatically with Aspose.Diagram for Java. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

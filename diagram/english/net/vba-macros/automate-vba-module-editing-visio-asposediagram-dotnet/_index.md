@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering VBA Module Modification in Visio Diagrams with Aspose.Diagram .NET
 
 ## Introduction
@@ -173,7 +170,3 @@ Ready to take your automation skills to the next level? Start implementing these
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 With this comprehensive guide, you're now equipped to enhance your Visio automation capabilities using Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

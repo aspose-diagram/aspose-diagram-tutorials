@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comprehensive Guide to Checking Master Presence in Visio Stencils Using Aspose.Diagram .NET
 
 ## Introduction
@@ -209,7 +206,3 @@ To explore further, consider diving into the Aspose.Diagram documentation or exp
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you can effectively integrate Aspose.Diagram into your .NET applications to manage Visio files with ease. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

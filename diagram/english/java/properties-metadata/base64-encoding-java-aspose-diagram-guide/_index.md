@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Base64 Encoding in Java: A Comprehensive Guide with Aspose.Diagram
 
 ## Introduction
@@ -265,7 +262,3 @@ For further assistance, consider reaching out to Aspose's support community:
 - [Aspose Support Tickets](https://purchase.aspose.com/support) for direct help.
 
 With these resources at your disposal, you're well-equipped to master Base64 encoding in Java while integrating with Aspose.Diagram. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

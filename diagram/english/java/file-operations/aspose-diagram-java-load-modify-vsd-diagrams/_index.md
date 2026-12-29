@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram Java: Load and Modify VSD Diagrams
 
 ## Introduction
@@ -235,7 +232,3 @@ A5: Consider processing diagrams in smaller parts and optimizing memory usage by
 ---
 
 By following this guide, you're now equipped to handle Visio diagrams programmatically with Aspose.Diagram for Java. Explore further and integrate these skills into your Java projects!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

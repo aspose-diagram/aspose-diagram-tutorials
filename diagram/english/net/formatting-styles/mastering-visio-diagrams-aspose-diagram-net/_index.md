@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Visio Diagrams: Modify Shape Gradient Fills using Aspose.Diagram .NET
 
 ## Introduction
@@ -208,7 +205,3 @@ You've now mastered the art of modifying shape gradient fills using Aspose.Diagr
 - **Free Trial**: Start with a free trial on the [trial downloads page](https://releases.aspose.com/diagram/net/).
 - **Temporary License**: Apply for one through [Aspose's temporary licensing page](https://purchase.aspose.com/temporary-license/).
 - **Support**: Join the discussion and get help at the [Aspose Forum](https://forum.aspose.com/c/diagram/10).
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

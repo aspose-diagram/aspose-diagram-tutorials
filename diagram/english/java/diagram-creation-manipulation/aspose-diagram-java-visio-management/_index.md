@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Title: Master Copying and Managing Visio Diagrams Using Aspose.Diagram Java
 
 ## Introduction
@@ -256,7 +253,3 @@ Ready to start? Implement the solution today!
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 With this comprehensive guide, you're now well-equipped to use Aspose.Diagram for Java in your projects. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

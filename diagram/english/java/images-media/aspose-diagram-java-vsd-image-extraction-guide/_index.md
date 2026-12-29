@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram Java: Loading and Extracting Images from VSD Files
 
 ## Introduction
@@ -204,7 +201,3 @@ Ready to take it further? Dive into the Aspose documentation or join their commu
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 With this comprehensive guide, you're now equipped to handle Visio files with confidence in your Java applications. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram for Java: Loading and Manipulating Visio Diagrams
 
 ## Introduction
@@ -224,7 +221,3 @@ You’ve now explored how to load, manipulate, and save Visio diagrams using Asp
 - Support: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey to mastering diagram manipulation with Aspose.Diagram for Java today!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

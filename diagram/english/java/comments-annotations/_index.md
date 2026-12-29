@@ -4,9 +4,7 @@ description: "Learn to add, edit, and manage comments and annotations in Visio d
 weight: 14
 url: "/java/comments-annotations/"
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Visio Comments and Annotations Tutorials for Aspose.Diagram Java
 
 Our comments and annotations tutorials demonstrate how to implement collaborative features in Visio diagrams using Aspose.Diagram for Java. These comprehensive guides show you how to add page-level and shape-level comments, edit existing annotations, manage comment visibility, and implement review workflows programmatically. Each tutorial includes detailed Java code examples for common annotation scenarios, helping you build applications that support team collaboration and diagram review processes.
@@ -24,7 +22,3 @@ Learn how to add page-level comments to Visio diagrams using Aspose.Diagram for 
 - [Aspose.Diagram Forum](https://forum.aspose.com/c/diagram)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

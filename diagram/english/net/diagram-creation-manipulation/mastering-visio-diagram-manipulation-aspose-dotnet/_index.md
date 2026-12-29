@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Visio Diagram Manipulation with Aspose.Diagram .NET: Load, Access, and Connect Shapes
 
 ## Introduction
@@ -182,7 +179,3 @@ To further enhance your skills, consider exploring additional features of Aspose
 - **Support Forum**: [Aspose Diagram Support](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey with Aspose.Diagram for .NET today, and transform how you work with Visio diagrams programmatically!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

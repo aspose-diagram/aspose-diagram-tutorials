@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Safely Remove Macros from a Visio Diagram Using Aspose.Diagram for .NET
 
 ## Introduction
@@ -174,7 +171,3 @@ Don't hesitate to try out implementing this solution in your own applications!
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you should now be equipped to remove macros from Visio diagrams using Aspose.Diagram for .NET with confidence and ease. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

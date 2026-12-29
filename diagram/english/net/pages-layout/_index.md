@@ -4,9 +4,7 @@ description: "Learn to work with pages, orientation, layout, and page-level elem
 weight: 8
 url: "/net/pages-layout/"
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Visio Page and Layout Management Tutorials for Aspose.Diagram .NET
 
 Master page and layout management with our comprehensive Aspose.Diagram tutorials for .NET developers. These step-by-step guides demonstrate how to add and remove pages, set page orientation and size, manage page layouts, configure headers and footers, and implement page-level settings programmatically. Each tutorial provides practical C# code examples for common page management tasks, helping you build applications that create well-structured, professionally formatted diagrams.
@@ -33,7 +31,3 @@ Learn how to change the orientation of Visio pages programmatically using Aspose
 - [Aspose.Diagram Forum](https://forum.aspose.com/c/diagram)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

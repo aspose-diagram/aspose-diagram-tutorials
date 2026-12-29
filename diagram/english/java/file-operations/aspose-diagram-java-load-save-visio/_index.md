@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Save a Visio Diagram Using Aspose.Diagram for Java
 
 Are you struggling to manage and automate the handling of Visio files programmatically? Whether it's saving space, ensuring consistency, or integrating into larger systems, this guide is here to help. In this comprehensive tutorial, we'll dive into using **Aspose.Diagram for Java** to load an existing Visio diagram, configure save options, and save it back with specific settings.
@@ -190,7 +187,3 @@ A: Visit the [Aspose Forum](https://forum.aspose.com/c/diagram/10) for discussio
 - **Temporary License**: Obtain it via [this link](https://purchase.aspose.com/temporary-license/).
 
 We hope this guide empowers you to leverage Aspose.Diagram for Java effectively. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

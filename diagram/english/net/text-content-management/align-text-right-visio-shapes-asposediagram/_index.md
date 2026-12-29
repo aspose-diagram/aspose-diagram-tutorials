@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Visio Diagrams: Setting Shape Text Position at Right with Aspose.Diagram .NET
 
 ## Introduction
@@ -197,7 +194,3 @@ Explore more features of Aspose.Diagram, such as adding shapes or converting dia
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 This comprehensive guide should equip you with the knowledge to enhance your Visio diagrams using Aspose.Diagram .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

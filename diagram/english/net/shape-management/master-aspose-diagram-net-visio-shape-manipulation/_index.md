@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram .NET: Loading and Accessing Visio Shapes
 
 ## Introduction
@@ -204,7 +201,3 @@ In this tutorial, we’ve covered how to load Visio diagrams and access specific
 - **Support**: Join discussions or ask questions on the [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey with Aspose.Diagram for .NET, and transform how you handle Visio files within your applications. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

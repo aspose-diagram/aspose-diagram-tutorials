@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Process Visio Files with Aspose.Diagram .NET
 
 ## Introduction
@@ -211,7 +208,3 @@ A5: Check the [support forum](https://forum.aspose.com/c/diagram/10) for solutio
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 This comprehensive guide should help you efficiently implement and use Aspose.Diagram for .NET in your projects, unlocking powerful capabilities for handling Visio files programmatically. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

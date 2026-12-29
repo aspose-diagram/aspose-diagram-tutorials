@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram .NET: Load Stencil and Extract Icons
 
 ## Introduction
@@ -205,7 +202,3 @@ In this tutorial, you've learned how to load stencil files, extract icons, and s
 - **Support Forum:** [Aspose Diagram Forum](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey to mastering Aspose.Diagram for .NET today, and streamline how you handle diagrams in your projects!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

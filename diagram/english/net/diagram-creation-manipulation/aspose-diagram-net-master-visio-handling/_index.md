@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementing Aspose.Diagram .NET: Master Presence Check and Visio Document Handling
 
 ## Introduction
@@ -198,7 +195,3 @@ To further explore Aspose.Diagram's capabilities, consider experimenting with ad
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you're well-equipped to integrate Aspose.Diagram functionalities into your .NET applications effectively. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

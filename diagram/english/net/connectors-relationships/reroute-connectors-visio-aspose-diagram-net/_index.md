@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Reroute Connectors in Visio Diagrams Using Aspose.Diagram .NET
 
 ## Introduction
@@ -180,7 +177,3 @@ Ready to take your diagramming skills to the next level? Try implementing these 
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/diagram/10) 
 
 With this comprehensive guide, you're now equipped to enhance your Visio diagrams using Aspose.Diagram .NET. Happy diagramming!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

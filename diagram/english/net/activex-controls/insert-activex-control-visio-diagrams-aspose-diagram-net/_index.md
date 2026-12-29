@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Insert an ActiveX Control into a Visio Diagram Using Aspose.Diagram .NET
 
 ## Introduction
@@ -187,7 +184,3 @@ You've successfully learned how to insert an ActiveX control into a Visio diagra
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey with Aspose.Diagram for .NET and transform your Visio diagrams today!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

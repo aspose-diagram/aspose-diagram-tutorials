@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Move a Visio Shape Using Aspose.Diagram .NET
 
 ## Introduction
@@ -170,7 +167,3 @@ Ready to try it out? Implement these steps in your project today and streamline 
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Happy coding, and enjoy exploring the capabilities of Aspose.Diagram for .NET!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

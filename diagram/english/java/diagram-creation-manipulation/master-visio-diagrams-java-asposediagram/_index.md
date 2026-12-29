@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Visio Diagrams in Java with Aspose.Diagram: Load and Retrieve Visio Masters
 
 ## Introduction
@@ -177,7 +174,3 @@ A: You can start with a free trial that offers limited functionality. For full a
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey to master Visio diagram manipulation in Java with Aspose.Diagram. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

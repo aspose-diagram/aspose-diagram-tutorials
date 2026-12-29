@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram .NET: Reading a VSD File and Counting Pages
 
 ## Introduction
@@ -176,7 +173,3 @@ To further explore Aspose.Diagram's capabilities, consider diving deeper into it
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Now that you're equipped with the knowledge, go ahead and integrate Aspose.Diagram into your .NET projects. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

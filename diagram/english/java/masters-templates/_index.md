@@ -4,9 +4,7 @@ description: "Complete tutorials for working with Visio masters, stencils, and t
 weight: 9
 url: "/java/masters-templates/"
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Visio Masters and Templates Tutorials for Aspose.Diagram Java
 
 Our masters and templates tutorials provide in-depth guidance for working with Visio masters and stencils using Aspose.Diagram in Java. These detailed guides demonstrate how to access and use existing masters, create custom masters, work with stencil files, and implement template-based diagram generation. Each tutorial includes working Java code examples for master management scenarios, helping you build applications that leverage Visio's powerful templating capabilities for consistent, reusable diagram components.
@@ -39,7 +37,3 @@ Learn how to use Aspose.Diagram for Java to load stencil files and export icons 
 - [Aspose.Diagram Forum](https://forum.aspose.com/c/diagram)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

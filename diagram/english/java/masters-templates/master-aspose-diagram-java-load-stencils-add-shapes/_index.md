@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Harness the Power of Aspose.Diagram Java: Load and Add Shapes with Mastery
 
 ## Introduction
@@ -223,7 +220,3 @@ You've now mastered loading stencils and adding shapes using Aspose.Diagram for 
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 This tutorial is designed to provide a comprehensive understanding of loading stencils and adding shapes in Aspose.Diagram for Java, ensuring you can apply these skills effectively in your projects.
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

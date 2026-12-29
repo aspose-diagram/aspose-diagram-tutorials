@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram Java: Load a Visio Diagram and Calculate Maximum Page ID
 
 ## Introduction
@@ -191,7 +188,3 @@ Ready to take action? Try implementing these solutions in your next project and 
 - **Temporary License:** Obtain a temporary license from [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/)
 
 Embark on your journey to mastering Visio diagram manipulation today!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

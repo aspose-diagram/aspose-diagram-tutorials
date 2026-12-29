@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Create an SEO-Rich Title
 
 **Optimize Your Visio Diagrams for the Web: Mastering Aspose.Diagram Java to Save as HTML**
@@ -214,7 +211,3 @@ To continue expanding your skills, explore further functionalities within Aspose
 - **Support**: Encounter issues? Reach out through the [Aspose Support Forum](https://forum.aspose.com/c/diagram/10).
 
 With this knowledge, you're well-equipped to begin transforming your Visio diagrams into versatile HTML documents using Aspose.Diagram for Java. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

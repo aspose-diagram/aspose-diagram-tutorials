@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Add Shapes in .NET Visio Files Using Aspose.Diagram
 
 ## Introduction
@@ -230,7 +227,3 @@ Yes, you can access and edit properties of existing shapes using their IDs or na
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you're now equipped to enhance your Visio file management capabilities using Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

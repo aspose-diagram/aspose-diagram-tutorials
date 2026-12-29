@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Add OLE Shapes to a Visio Page Using Aspose.Diagram .NET
 
 ## Introduction
@@ -223,7 +220,3 @@ Ready to put these skills into action? Try integrating this functionality into y
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you've equipped yourself with the knowledge to enhance your Visio diagrams using Aspose.Diagram .NET. Happy diagramming!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

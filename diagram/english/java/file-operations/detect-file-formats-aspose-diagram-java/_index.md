@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Detect File Formats Using Aspose.Diagram in Java
 
 ## Introduction
@@ -160,7 +157,3 @@ A: Aspose.Diagram offers similar capabilities across .NET, C++, and more. Refer 
 - **Support Forum:** [Ask Questions Here](https://forum.aspose.com/c/diagram/10)
 
 We hope this guide helps you implement Aspose.Diagram effectively in your Java projects. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

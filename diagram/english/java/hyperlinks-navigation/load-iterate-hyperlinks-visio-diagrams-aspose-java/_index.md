@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Access Visio Diagrams and Iterate Through Hyperlinks Using Aspose.Diagram Java
 
 ## Introduction
@@ -203,7 +200,3 @@ Ready to put your new skills into practice? Dive in and start exploring!
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this tutorial, you are now equipped to handle Visio diagrams efficiently using Aspose.Diagram for Java. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram .NET: Apply Custom Style Sheets to Diagrams
 
 ## Introduction
@@ -254,7 +251,3 @@ As next steps, consider exploring more advanced features of Aspose.Diagram or in
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 With this comprehensive guide, you’re well-equipped to leverage Aspose.Diagram for .NET in your projects. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Extract Plain Text from Visio Shapes Using Aspose.Diagram .NET: A Comprehensive Guide
 
 ## Introduction
@@ -213,7 +210,3 @@ Ready to take your skills further? Implement this solution in your projects toda
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 This guide aims to provide a thorough understanding of extracting text from Visio shapes using Aspose.Diagram for .NET. Implement these steps in your projects and automate your document processing workflows efficiently!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Text Replacement in Visio Diagrams with Aspose.Diagram .NET
 
 ## Introduction
@@ -181,7 +178,3 @@ By now, you should have a solid understanding of how to implement text replaceme
 - **Support**: Join discussions and get help on the [Aspose Forum](https://forum.aspose.com/c/diagram/10).
 
 Embark on your journey to automate text replacement in Visio diagrams with Aspose.Diagram for .NET today!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

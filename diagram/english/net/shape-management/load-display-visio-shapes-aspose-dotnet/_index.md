@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Display Visio Diagram Shapes Information Using Aspose.Diagram .NET
 
 ## Introduction
@@ -190,7 +187,3 @@ A5: "Automating Visio diagram processing," "programmatically extracting shape da
 - **Support Forum**: [Aspose Support Community](https://forum.aspose.com/c/diagram/10)
 
 We hope this guide has provided you with valuable insights into working with Visio diagrams using Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

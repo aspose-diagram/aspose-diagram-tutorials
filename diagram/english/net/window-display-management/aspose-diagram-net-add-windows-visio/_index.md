@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Modify a Visio Diagram Using Aspose.Diagram .NET: Adding Windows
 
 ## Introduction
@@ -180,7 +177,3 @@ A: Visit the [official resources](https://reference.aspose.com/diagram/net/) and
 - **Support**: Get help from the community on the [Aspose Forum](https://forum.aspose.com/c/diagram/10). 
 
 By leveraging Aspose.Diagram for .NET, you can enhance your Visio diagrams programmatically with ease and efficiency. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

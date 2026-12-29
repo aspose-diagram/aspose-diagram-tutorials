@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Retrieve Parent Shapes in Visio Diagrams Using Aspose.Diagram .NET
 
 ## Introduction
@@ -188,7 +185,3 @@ A5: Follow memory management best practices in .NET and optimize file handling o
 - **Support Forum:** [Aspose Community Support](https://forum.aspose.com/c/diagram/10)
 
 Embrace the power of Aspose.Diagram for .NET to enhance your Visio diagram management and automation capabilities. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

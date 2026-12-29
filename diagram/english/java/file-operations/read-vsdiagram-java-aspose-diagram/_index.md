@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Easily Read a VSD File with Aspose.Diagram Java
 
 ## Introduction
@@ -181,7 +178,3 @@ Explore further functionalities of Aspose.Diagram, such as editing or converting
 - [Free Trial and Temporary License](https://releases.aspose.com/diagram/java/)
 
 By following this guide, you'll be well-equipped to start integrating Visio file processing into your Java applications with Aspose.Diagram. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

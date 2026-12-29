@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Master Aspose.Diagram .NET for Copying Visio Diagrams
 
 ## Introduction
@@ -250,7 +247,3 @@ Optimize by managing memory efficiently, disposing of objects when done, and usi
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this comprehensive guide, you're now equipped to handle Visio diagrams with ease using Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

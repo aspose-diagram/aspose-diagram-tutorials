@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Shape Transformation in .NET Visio Files Using Aspose.Diagram
 
 Welcome to the definitive guide on leveraging Aspose.Diagram for .NET to transform and position shapes within Microsoft Visio files programmatically. Whether you're an experienced developer or just starting, this tutorial will equip you with the knowledge to manipulate Visio diagrams like a pro.
@@ -207,7 +204,3 @@ A5: Absolutely! Aspose.Diagram can be integrated with various .NET libraries to 
 - **Support**: [Aspose Forum Support](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you should be well on your way to mastering shape transformations in .NET Visio files using Aspose.Diagram. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

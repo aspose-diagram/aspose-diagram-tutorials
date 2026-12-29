@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Visio Diagrams with Aspose.Diagram .NET: Load, Modify, and Save as PDF
 
 ## Introduction
@@ -227,7 +224,3 @@ Congratulations! You've learned how to leverage Aspose.Diagram for .NET to effic
 ---
 
 We hope this tutorial has been insightful and that you feel confident in applying these techniques to your projects. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

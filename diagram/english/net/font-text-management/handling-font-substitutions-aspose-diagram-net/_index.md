@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementing Document Warnings Callback in Aspose.Diagram .NET for Font Substitutions
 
 ## Introduction
@@ -201,7 +198,3 @@ Ready to implement these solutions in your projects? Give it a try today!
 - **Support:** Engage with the community or seek help at the [Aspose Forum](https://forum.aspose.com/c/diagram/10).
 
 By following this guide, you're well on your way to mastering font substitution handling in Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

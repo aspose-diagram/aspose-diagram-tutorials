@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Title: Mastering Aspose.Diagram .NET: Set Shape Text Position at Bottom in Visio Diagrams
 
 ## Introduction
@@ -175,7 +172,3 @@ You've now mastered setting the text position at the bottom of shapes in Visio d
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 This comprehensive guide should help you effectively position text in your Visio diagrams using Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

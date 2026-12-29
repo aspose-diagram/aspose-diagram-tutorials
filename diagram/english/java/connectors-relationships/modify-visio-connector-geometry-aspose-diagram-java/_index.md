@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Modify Visio Connector Geometry Using Aspose.Diagram for Java
 
 ## Introduction
@@ -207,7 +204,3 @@ You now have a solid understanding of how to modify Visio connector geometry usi
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey with Aspose.Diagram for Java today, and unlock the full potential of automated Visio diagram modifications!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

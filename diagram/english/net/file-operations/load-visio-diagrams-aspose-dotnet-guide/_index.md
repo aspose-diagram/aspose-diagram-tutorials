@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load Visio Diagrams in .NET with Aspose.Diagram: A Comprehensive Guide
 
 ## Introduction
@@ -159,7 +156,3 @@ A: Check file paths and permissions first; review Aspose's [support forums](http
 - **Temporary License:** [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Embrace the power of Aspose.Diagram in your .NET projects and transform how you handle Visio diagrams today!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

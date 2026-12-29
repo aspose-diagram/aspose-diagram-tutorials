@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Export a VSD Diagram to SWF Format Using Aspose.Diagram .NET
 
 ## Introduction
@@ -167,7 +164,3 @@ Why wait? Try implementing this solution in your projects today and experience t
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this tutorial, you are now equipped to convert your VSD diagrams into SWF format using Aspose.Diagram for .NET. Enjoy the enhanced capabilities and take your projects to the next level!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

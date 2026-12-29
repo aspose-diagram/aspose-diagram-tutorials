@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram .NET: Update Shape Fill in .NET Diagrams
 
 ## Introduction
@@ -203,7 +200,3 @@ Ready to dive deeper? Start implementing these techniques in your projects today
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 With these resources, you're well-equipped to make the most of Aspose.Diagram for .NET in your applications. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

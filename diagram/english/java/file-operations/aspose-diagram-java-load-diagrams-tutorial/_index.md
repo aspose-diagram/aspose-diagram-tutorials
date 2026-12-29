@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram Java: Load and Initialize Diagrams Like a Pro
 
 ## Introduction
@@ -179,7 +176,3 @@ We encourage you to try implementing these solutions in your projects and explor
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 This comprehensive guide should serve as a strong foundation for working with Aspose.Diagram in your Java applications. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

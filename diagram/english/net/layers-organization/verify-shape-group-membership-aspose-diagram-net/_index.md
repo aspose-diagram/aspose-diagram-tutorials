@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Verify if a Shape is Part of a Group Using Aspose.Diagram .NET
 
 ## Introduction
@@ -186,7 +183,3 @@ As next steps, consider exploring more features offered by Aspose.Diagram or int
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you can efficiently check group membership for shapes in Visio diagrams using Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

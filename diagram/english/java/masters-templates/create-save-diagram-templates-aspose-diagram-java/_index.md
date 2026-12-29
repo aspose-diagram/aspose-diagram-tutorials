@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Save Diagram Templates Using Aspose.Diagram for Java
 
 ## Introduction
@@ -251,7 +248,3 @@ A: Visit the [Aspose Forum](https://forum.aspose.com/c/diagram/10) for community
 - **Free Trial**: Start with a free trial at [Aspose Free Downloads](https://releases.aspose.com/diagram/java/)
 - **Temporary License**: Request a temporary license [here](https://purchase.aspose.com/temporary-license/)
 - **Support**: Get help on the [Aspose Forum](https://forum.aspose.com/c/diagram/10)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

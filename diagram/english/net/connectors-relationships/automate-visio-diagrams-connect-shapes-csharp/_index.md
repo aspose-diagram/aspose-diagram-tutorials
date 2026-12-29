@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Glue Shapes in a Visio Diagram Using Aspose.Diagram .NET
 
 ## Introduction
@@ -177,7 +174,3 @@ Feel free to dive deeper into other functionalities of Aspose.Diagram and see ho
 - [Community Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey with Aspose.Diagram for .NET and elevate your Visio diagram manipulation skills today!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

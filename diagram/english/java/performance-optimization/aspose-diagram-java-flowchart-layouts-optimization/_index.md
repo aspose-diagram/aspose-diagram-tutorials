@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comprehensive Guide to Implementing Aspose.Diagram: Flowchart Layouts with Visio Diagrams
 
 ### Introduction
@@ -194,7 +191,3 @@ By following this guide, you've learned how to utilize Aspose.Diagram for Java t
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 This tutorial aimed to provide a detailed, step-by-step guide for implementing flowchart layouts in Visio diagrams using Aspose.Diagram. Happy diagramming!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

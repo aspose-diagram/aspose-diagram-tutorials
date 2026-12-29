@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipulating Visio OLE Objects in .NET with Aspose.Diagram
 
 ## Introduction
@@ -231,7 +228,3 @@ Ready to take the next step? Consider exploring additional features of Aspose.Di
 - **Support**: https://forum.aspose.com/c/diagram/10
 
 Embrace the power of Aspose.Diagram for .NET and transform your Visio file manipulation tasks today!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

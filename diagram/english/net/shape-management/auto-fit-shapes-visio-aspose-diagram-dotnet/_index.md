@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementing Auto Fit Shapes in Visio with Aspose.Diagram for .NET
 
 ## Introduction
@@ -200,7 +197,3 @@ You now have a solid understanding of how to implement auto-fitting shapes and m
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you'll be well-equipped to implement auto-fitting shapes in your Visio diagrams with Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

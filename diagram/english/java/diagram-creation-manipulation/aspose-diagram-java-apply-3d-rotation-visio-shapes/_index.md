@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementing 3D Rotation Effects on Visio Shapes Using Aspose.Diagram for Java
 
 ## Introduction
@@ -246,7 +243,3 @@ For further exploration, consider experimenting with other Aspose.Diagram featur
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this tutorial, you should now have the skills to enhance your Visio diagrams with 3D rotation effects using Aspose.Diagram for Java. Try implementing these techniques in your projects and explore further functionalities within the Aspose library!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

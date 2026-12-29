@@ -4,9 +4,7 @@ description: "Complete tutorials for adding, formatting, and managing text conte
 weight: 6
 url: "/net/text-content-management/"
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Visio Text and Content Management Tutorials for Aspose.Diagram .NET
 
 Learn how to create content-rich Visio diagrams with our Aspose.Diagram .NET text management tutorials. These detailed guides demonstrate how to add and format text in shapes, create text blocks, apply font styling, implement text positioning, and manage text content across entire diagrams. Each tutorial includes working C# code examples that show how to create professional diagrams with clear, well-formatted text that enhances information communication and maintains visual consistency.
@@ -45,7 +43,3 @@ Learn how to use Aspose.Diagram for .NET to effortlessly set text at the top of 
 - [Aspose.Diagram Forum](https://forum.aspose.com/c/diagram)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

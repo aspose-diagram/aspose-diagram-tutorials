@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Image Replacement in VSD Diagrams with Aspose.Diagram .NET
 
 ## Introduction
@@ -220,7 +217,3 @@ Ready to take on more challenges? Implement this solution in a real-world projec
 - **Support Forum**: [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey to mastering Visio automation with Aspose.Diagram .NET today!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

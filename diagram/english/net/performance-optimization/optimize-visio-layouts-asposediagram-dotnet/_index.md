@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimize Visio Layouts with Aspose.Diagram in .NET: A Practical Guide
 
 ## Introduction
@@ -230,7 +227,3 @@ To continue expanding your skills, explore more advanced features of Aspose.Diag
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 This guide should serve as a comprehensive resource for optimizing Visio layouts using Aspose.Diagram in .NET. Explore further to unlock even more potential with this powerful library!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

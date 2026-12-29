@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Visio Diagram Management with Aspose.Diagram .NET
 
 ## Introduction
@@ -238,7 +235,3 @@ A: Use the `IsConnected` method provided by the Aspose.Diagram library after ret
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 With this comprehensive guide, you're well-equipped to handle Visio diagram management using Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

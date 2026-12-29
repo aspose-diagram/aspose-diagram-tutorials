@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Display Grids, Guides, Rulers, and Page Breaks in Visio Diagrams Using Aspose.Diagram for Java
 
 ## Introduction
@@ -217,7 +214,3 @@ Ready to take your diagramming skills to the next level? Implement these enhance
 - **Support:** https://forum.aspose.com/c/diagram/10
 
 This comprehensive guide should help you get started with enhancing your Visio diagrams using Aspose.Diagram for Java. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

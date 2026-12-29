@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Shape Creation and Connection in Visio with Aspose.Diagram Java
 
 ## Introduction
@@ -224,7 +221,3 @@ A5. Currently, the library primarily supports 2D diagram features, but it’s co
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 By mastering these techniques, you can leverage Aspose.Diagram to its fullest potential in your Java applications.
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

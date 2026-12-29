@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram Java: Calculating the Center of a Visio Sub-shape
 
 In today's fast-paced world, managing complex diagrams efficiently is crucial for businesses across industries. Whether you're an architect designing blueprints or an engineer creating schematics, being able to manipulate and analyze your Visio files programmatically can significantly enhance productivity. This tutorial will guide you through using Aspose.Diagram for Java to calculate the center of a sub-shape within a Visio diagram—a task that's vital for precise layout adjustments and automation.
@@ -227,7 +224,3 @@ Check out [Aspose Documentation](https://reference.aspose.com/diagram/java/) for
 - **Support Forum**: For questions, visit [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 This tutorial is designed to help you master Aspose.Diagram for Java, enabling you to automate and enhance your diagram-related workflows effectively. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

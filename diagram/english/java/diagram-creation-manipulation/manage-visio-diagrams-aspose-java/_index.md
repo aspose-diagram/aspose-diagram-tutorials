@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Work with Visio Diagrams in Java Using Aspose.Diagram
 
 In today's digital age, manipulating Visio diagrams programmatically can save you time and streamline business processes. Whether you need to load existing diagrams, remove macros, or save modifications, Aspose.Diagram for Java provides a comprehensive toolkit to handle these tasks efficiently. This tutorial will guide you through using the Aspose.Diagram library in Java to manage Visio files seamlessly.
@@ -240,7 +237,3 @@ Next steps include exploring advanced features like editing shapes or converting
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By mastering these features, you'll be well-equipped to handle complex Visio diagram tasks in Java applications. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

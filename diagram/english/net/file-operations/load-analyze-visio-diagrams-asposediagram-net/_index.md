@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Analyze Visio Diagrams (.vsd) Using Aspose.Diagram for .NET
 
 ## Introduction
@@ -186,7 +183,3 @@ Absolutely! You can edit existing diagrams by adding, removing, or modifying sha
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 This comprehensive guide equips you with the knowledge to leverage Aspose.Diagram for .NET, enhancing your applications' capabilities in managing and analyzing Visio diagrams. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

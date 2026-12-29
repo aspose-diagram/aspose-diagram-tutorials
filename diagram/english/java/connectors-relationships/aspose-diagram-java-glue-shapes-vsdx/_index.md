@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram Java: Glue Shapes in VSDX Diagrams
 
 ## Introduction
@@ -233,7 +230,3 @@ Ready to take your Java diagram manipulation skills to the next level? Try imple
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 With this comprehensive guide, you’re well-equipped to leverage Aspose.Diagram Java for your diagrammatic needs. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

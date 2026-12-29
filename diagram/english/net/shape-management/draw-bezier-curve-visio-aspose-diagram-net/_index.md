@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Draw a Bezier Curve in Visio Using Aspose.Diagram .NET
 
 ## Introduction
@@ -209,7 +206,3 @@ Ready to take it a step further? Dive into more complex projects or explore addi
 - **Support**: Join the discussion and get support from the community on [Aspose Forum](https://forum.aspose.com/c/diagram/10). 
 
 Embark on your next project with confidence, knowing you have the tools and knowledge to enhance your Visio diagrams. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

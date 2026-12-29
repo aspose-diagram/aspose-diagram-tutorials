@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Implement Shape Protection in Visio Diagrams Using Aspose.Diagram .NET
 
 ## Introduction
@@ -180,7 +177,3 @@ A5: Keywords like "Aspose Diagram protect Visio shapes C#," "lock properties in 
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 With this comprehensive guide, you're now equipped to implement shape protection in Visio using Aspose.Diagram .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

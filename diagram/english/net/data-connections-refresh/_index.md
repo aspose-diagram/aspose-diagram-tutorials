@@ -4,9 +4,7 @@ description: "Complete tutorials for working with data connections, refreshing d
 weight: 15
 url: "/net/data-connections-refresh/"
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Visio Data Connections and Refresh Tutorials for Aspose.Diagram .NET
 
 Learn to create data-driven Visio diagrams with our Aspose.Diagram .NET data connection tutorials. These practical guides demonstrate how to establish data connections, refresh external data sources, manage data records, and implement dynamic content updates. Each tutorial includes working C# code examples for common data integration scenarios, helping you build applications that can create and maintain diagrams that automatically reflect current information from external data sources.
@@ -23,7 +21,3 @@ Learn to create data-driven Visio diagrams with our Aspose.Diagram .NET data con
 - [Aspose.Diagram Forum](https://forum.aspose.com/c/diagram)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

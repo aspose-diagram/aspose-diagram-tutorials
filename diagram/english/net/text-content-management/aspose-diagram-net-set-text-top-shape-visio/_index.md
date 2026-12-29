@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram .NET: Set Shape Text to the Top in Visio
 
 ## Introduction
@@ -196,7 +193,3 @@ Ready to dive deeper? Try implementing these solutions today!
 - **Support Forum:** [Aspose Community](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you can seamlessly integrate Aspose.Diagram's text positioning capabilities into your Visio projects. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

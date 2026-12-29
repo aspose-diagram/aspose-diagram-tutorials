@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Secure Your Visio Diagrams with Aspose.Diagram .NET: A Comprehensive Guide
 
 ## Introduction
@@ -189,7 +186,3 @@ Try implementing these techniques in your next project, and ensure your Visio di
 - **Support**: Visit the [Aspose Forum](https://forum.aspose.com/c/diagram/10) for assistance. 
 
 We hope you found this guide helpful in securing your Visio diagrams with Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

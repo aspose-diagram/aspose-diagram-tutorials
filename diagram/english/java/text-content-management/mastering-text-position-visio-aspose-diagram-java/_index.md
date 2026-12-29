@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Shape Text Positioning in Visio with Aspose.Diagram Java
 
 In the world of diagram creation and manipulation, precise control over elements is crucial. Whether you're designing workflows, architectural plans, or complex data models, ensuring that text within shapes is perfectly aligned can make a significant difference in clarity and professionalism. This tutorial will guide you through using Aspose.Diagram for Java to set the text position at the bottom of a shape in Visio diagrams, enhancing both your workflow efficiency and diagram quality.
@@ -196,7 +193,3 @@ Ready to put your skills into action? Try implementing this solution on a sample
 - Free Trial: [Download a Temporary License](https://purchase.aspose.com/temporary-license/) 
 
 With these resources and guidance, you're well-equipped to start implementing sophisticated text positioning in your Visio diagrams using Aspose.Diagram for Java. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

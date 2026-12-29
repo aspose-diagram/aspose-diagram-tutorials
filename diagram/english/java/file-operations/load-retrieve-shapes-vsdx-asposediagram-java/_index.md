@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Retrieve Shapes in VSDX Diagrams Using Aspose.Diagram for Java
 
 ## Introduction
@@ -175,7 +172,3 @@ By following this tutorial, you've learned how to load VSDX files and retrieve s
 - **Support**: https://forum.aspose.com/c/diagram/10
 
 By following this comprehensive guide, you're well on your way to mastering Visio diagram manipulation with Aspose.Diagram for Java. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

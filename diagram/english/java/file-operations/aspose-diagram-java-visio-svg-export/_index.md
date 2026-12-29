@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Create and Optimize Visio Diagrams with Aspose.Diagram for Java: Selective SVG Export
 
 ## Introduction
@@ -227,7 +224,3 @@ As next steps, consider exploring more advanced features of Aspose.Diagram or in
 - **Support:** For help, visit the [Aspose Forum](https://forum.aspose.com/c/diagram/10).
 
 Now that you have all the information needed to optimize your Visio diagrams with Aspose.Diagram for Java, why not give it a try and see how it can enhance your projects?
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

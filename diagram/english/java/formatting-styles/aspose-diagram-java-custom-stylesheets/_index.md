@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Apply Custom Style Sheets to Diagrams using Aspose.Diagram Java
 
 ## Introduction
@@ -270,7 +267,3 @@ A: Double-check the spelling of the shape name, ensure it’s present on the int
 - **Free Trial**: [Aspose Free Trials](https://releases.aspose.com/diagram/java/)
 - **Temporary License**: [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

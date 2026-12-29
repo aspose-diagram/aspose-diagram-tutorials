@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Visio Stencils in Java: Load Diagram from VSS File with Aspose.Diagram
 
 ## Introduction
@@ -177,7 +174,3 @@ Next steps could include exploring more advanced features of the Aspose.Diagram 
 - Support: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey to mastering Visio stencils with Aspose.Diagram and explore the vast potential it brings to your Java applications.
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

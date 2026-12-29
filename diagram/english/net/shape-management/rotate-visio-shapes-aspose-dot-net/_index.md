@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Rotate a Visio Shape Using Aspose.Diagram for .NET
 
 ## Introduction
@@ -156,7 +153,3 @@ For more detailed information, visit:
 - [Free Trial and Temporary License](https://releases.aspose.com/diagram/net/)
 
 Explore these resources to deepen your understanding of Aspose.Diagram's capabilities and how it can fit into your development toolkit. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

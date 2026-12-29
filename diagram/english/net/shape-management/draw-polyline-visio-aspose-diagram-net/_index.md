@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Draw a Polyline on a Visio Page Using Aspose.Diagram .NET
 
 ## Introduction
@@ -173,7 +170,3 @@ For further exploration, consider experimenting with other drawing features prov
 - **Support**: [Community Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this comprehensive guide, you should be well-equipped to draw polylines on Visio pages using Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

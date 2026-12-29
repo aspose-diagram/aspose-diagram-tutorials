@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Draw a Spline in Visio using Aspose.Diagram .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -162,7 +159,3 @@ A: Visit [Aspose’s Support Forum](https://forum.aspose.com/c/diagram/10) for a
 - **Temporary License**: [Request Here](https://purchase.aspose.com/temporary-license/)
 
 Embark on your journey to mastering Visio diagram enhancements with Aspose.Diagram today!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Implement Aspose.Diagram Java for Text Replacement in VSDX Files
 
 ## Introduction
@@ -200,7 +197,3 @@ You've now mastered how to implement text replacement in VSDX files using Aspose
 - [Community Support Forum](https://forum.aspose.com/c/diagram/10)
 
 This guide equips you with the knowledge to efficiently implement text replacement in your VSDX files using Aspose.Diagram for Java. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

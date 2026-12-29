@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Control Page Visibility in Visio Diagrams Using Aspose.Diagram for Java
 
 ## Introduction
@@ -220,7 +217,3 @@ A: Ensure your license file path is correct and that it's properly set in your a
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 By implementing the steps outlined in this tutorial, you can effectively manage page visibility within your Visio diagrams using Aspose.Diagram for Java. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

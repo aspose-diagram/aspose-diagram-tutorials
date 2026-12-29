@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Enable Grid Visibility in .NET Visio Documents Using Aspose.Diagram
 
 ## Introduction
@@ -189,7 +186,3 @@ Ready to give it a try? Start by enabling grid visibility in your next Visio pro
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this tutorial, you're well on your way to mastering Visio diagram manipulation with Aspose.Diagram. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

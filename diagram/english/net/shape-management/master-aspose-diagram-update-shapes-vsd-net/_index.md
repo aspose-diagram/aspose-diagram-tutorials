@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Title: Mastering Aspose.Diagram .NET: Load and Update Diagram Shapes
 
 ## Introduction
@@ -168,7 +165,3 @@ You've now mastered loading, locating, and updating VSD shapes using Aspose.Diag
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you should now be well-equipped to leverage Aspose.Diagram for .NET in your applications. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

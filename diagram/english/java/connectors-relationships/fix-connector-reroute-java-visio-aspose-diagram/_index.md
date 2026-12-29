@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Fix Connector Reroute in Java Visio Diagrams Using Aspose.Diagram
 
 ## Introduction
@@ -223,7 +220,3 @@ Next steps could include exploring more advanced features of the Aspose.Diagram 
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you can effectively manage connector behaviors in your Visio diagrams using Aspose.Diagram for Java. Happy diagramming!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

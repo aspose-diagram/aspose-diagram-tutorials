@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Export Visio Pages to SVG using Aspose.Diagram .NET
 
 ## Introduction
@@ -168,7 +165,3 @@ To continue your journey with Aspose.Diagram, explore more features and capabili
 - Purchase: [Buy Aspose Products](https://purchase.aspose.com/buy)
 - Free Trial: [Start Your Free Trial](https://releases.aspose.com/diagram/net/)
 - Temporary License: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

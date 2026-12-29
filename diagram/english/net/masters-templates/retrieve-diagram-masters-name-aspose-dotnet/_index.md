@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Retrieve a Diagram Master by Name Using Aspose.Diagram .NET: A Practical Implementation Guide
 
 ## Introduction
@@ -171,7 +168,3 @@ Ready to take your .NET diagramming skills to the next level? Try implementing t
 - **Temporary License:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 By following this guide, you'll be well-equipped to implement and utilize the "Retrieve Master by Name" feature in your .NET applications using Aspose.Diagram. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

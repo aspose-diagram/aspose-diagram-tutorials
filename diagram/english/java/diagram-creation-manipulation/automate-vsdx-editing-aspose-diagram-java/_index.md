@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Manipulate VSDX Diagrams Using Aspose.Diagram Java
 
 ## Introduction
@@ -243,7 +240,3 @@ Next steps could include exploring more advanced features of Aspose.Diagram or i
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you'll be well-equipped to handle Visio diagrams in your Java applications using Aspose.Diagram. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

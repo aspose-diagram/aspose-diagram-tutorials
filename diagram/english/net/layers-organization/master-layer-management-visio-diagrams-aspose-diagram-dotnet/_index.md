@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Layer Management in Visio Diagrams Using Aspose.Diagram .NET
 
 ## Introduction
@@ -201,7 +198,3 @@ As next steps, consider exploring other features of Aspose.Diagram, such as shap
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By equipping yourself with these tools and techniques, you're well on your way to mastering Visio diagram manipulation using Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

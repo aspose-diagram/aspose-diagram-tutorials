@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Applying a Metered License in Aspose.Diagram .NET: A Comprehensive Guide
 
 ## Introduction
@@ -155,7 +152,3 @@ Next steps include exploring more advanced features of Aspose.Diagram or integra
 - **Temporary License:** [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 
 This comprehensive guide provides you with all the tools and knowledge to successfully implement a metered license using Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

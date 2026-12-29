@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram Java: Modifying Visio Diagrams' Lines and Arrows
 
 ## Introduction
@@ -220,7 +217,3 @@ Aspose.Diagram supports a range of formats, including older versions. Check the 
 - **Support Forum:** [Aspose Support Community](https://forum.aspose.com/c/diagram/10)
 
 This tutorial aims to equip you with the skills needed to leverage Aspose.Diagram for Java effectively, enhancing your productivity and creativity in managing Visio diagrams. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

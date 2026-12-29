@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementing Java VSDX Diagram Loading and Printing with Aspose.Diagram
 
 ## Introduction
@@ -195,7 +192,3 @@ Experiment with additional diagram functionalities provided by the library, such
 - **Temporary License:** Apply for a temporary license on the [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/). 
 
 We hope this tutorial has equipped you with the knowledge and tools needed to effectively manage VSDX diagrams in your Java applications. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

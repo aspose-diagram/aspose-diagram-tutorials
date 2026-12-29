@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Style Visio Diagrams Using Aspose.Diagram for Java
 
 ## Introduction
@@ -201,7 +198,3 @@ Ready to dive in? Start experimenting with Aspose.Diagram today!
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you can effectively manage and style Visio diagrams in your Java applications using Aspose.Diagram. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

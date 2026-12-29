@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Visio Diagrams: Insert a Blank Page Using Aspose.Diagram .NET
 
 ## Introduction
@@ -193,7 +190,3 @@ Explore other features of the Aspose.Diagram library, such as editing shapes or 
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you're now equipped to enhance your Visio documents with new capabilities using Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

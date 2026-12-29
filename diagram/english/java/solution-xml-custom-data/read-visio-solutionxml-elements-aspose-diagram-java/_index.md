@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Read Visio Solution XML Elements Using Aspose.Diagram Java
 
 ## Introduction
@@ -181,7 +178,3 @@ Integrate with databases, CRM systems, or document management solutions to autom
 - **Support Forum:** [Aspose Diagram Support](https://forum.aspose.com/c/diagram/10)
 
 By following this tutorial, you should be well-equipped to handle SolutionXML elements in your Java projects using Aspose.Diagram. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

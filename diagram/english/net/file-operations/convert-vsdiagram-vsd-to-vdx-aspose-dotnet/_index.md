@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Convert Visio Diagrams from VSD to VDX Using Aspose.Diagram .NET
 
 ## Introduction
@@ -151,7 +148,3 @@ For further exploration, consider experimenting with other features of Aspose.Di
 - **Temporary License:** Secure a temporary license for evaluation purposes at [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).
 
 Start converting your Visio diagrams today and unlock the potential of Aspose.Diagram in .NET!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

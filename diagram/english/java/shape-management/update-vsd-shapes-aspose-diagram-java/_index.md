@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram in Java: Update VSD Diagram Shapes Seamlessly
 
 ## Introduction
@@ -208,7 +205,3 @@ You've now mastered the essentials of updating VSD diagrams using Aspose.Diagram
 - **Support**: [Join the Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 With this comprehensive guide, you're now equipped to harness the full potential of Aspose.Diagram in Java. Happy diagramming!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

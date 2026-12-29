@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Protect a Visio Diagram Using Aspose.Diagram for Java
 
 ## Introduction
@@ -197,7 +194,3 @@ As next steps, explore additional features of Aspose.Diagram like converting for
 - [Support](https://forum.aspose.com/c/diagram/10)
 
 By following this comprehensive guide, you are now equipped to protect your Visio diagrams using Aspose.Diagram for Java effectively. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

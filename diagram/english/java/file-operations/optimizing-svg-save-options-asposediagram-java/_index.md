@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram Java: Optimizing SVG Save Options
 
 ## Introduction
@@ -220,7 +217,3 @@ Experiment with additional options like setting transparency or layering propert
 - [Free Trial and Temporary License](https://releases.aspose.com/diagram/java/)
 
 Start optimizing your SVG conversion workflows today with Aspose.Diagram for Java!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

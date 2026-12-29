@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Transform Your Visio Diagrams into Interactive HTML Pages Using Aspose.Diagram .NET
 
 ## Introduction
@@ -176,7 +173,3 @@ In this tutorial, we covered how to leverage Aspose.Diagram for .NET to convert 
 - **Support and Forum**: [Aspose Community Support](https://forum.aspose.com/c/diagram/10)
 
 Now that you're equipped with the knowledge, try implementing this solution in your projects today!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

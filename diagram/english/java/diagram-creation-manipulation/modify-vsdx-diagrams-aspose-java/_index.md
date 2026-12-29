@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Visio Files in Java: Modify VSDX Diagrams with Aspose.Diagram API
 
 Are you struggling to automate and manipulate your Microsoft Visio diagrams using Java? Learn how to load, access, modify, and save VSDX files effortlessly with the powerful Aspose.Diagram API. This comprehensive tutorial will guide you through each step of working with Visio files in Java, ensuring you have all the tools you need to streamline your diagram management tasks.
@@ -238,7 +235,3 @@ By following this guide, you now have the ability to load, access, modify, and s
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Embrace the power of Java and Aspose.Diagram to transform how you handle Visio files, making your document workflows more efficient and automated.
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

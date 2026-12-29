@@ -4,9 +4,7 @@ description: "Step-by-step tutorials for optimizing memory usage, improving proc
 weight: 24
 url: "/net/performance-optimization/"
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Visio Performance Optimization Tutorials for Aspose.Diagram .NET
 
 Learn how to build high-performance Visio processing applications with our Aspose.Diagram optimization tutorials for .NET. These practical guides demonstrate techniques for efficient memory management, execution time improvements, and strategies for handling large diagrams effectively. Each tutorial includes detailed C# code examples and best practices for optimizing critical performance aspects, ensuring your applications remain responsive and reliable even when working with substantial amounts of diagram data.
@@ -30,7 +28,3 @@ Learn how to optimize VSDX diagrams by removing unused styles using Aspose.Diagr
 - [Aspose.Diagram Forum](https://forum.aspose.com/c/diagram)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

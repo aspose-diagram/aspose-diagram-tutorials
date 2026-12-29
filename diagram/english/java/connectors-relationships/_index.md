@@ -4,9 +4,7 @@ description: "Learn to create and manage connectors, glue shapes, and establish 
 weight: 5
 url: "/java/connectors-relationships/"
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Visio Connectors and Relationships Tutorials with Aspose.Diagram for Java
 
 Discover how to create meaningful connections in Visio diagrams with our comprehensive Aspose.Diagram Java tutorials. These step-by-step guides teach you how to add connectors between shapes, manage glue points, configure connection behavior, and create dynamic relationships that maintain their integrity when diagrams are modified. Each tutorial provides practical Java code examples for common connection scenarios, helping you build more intelligent diagrams that accurately represent processes and relationships.
@@ -39,7 +37,3 @@ Learn how to stop connectors from rerouting in your Java Visio diagrams using As
 - [Aspose.Diagram Forum](https://forum.aspose.com/c/diagram)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

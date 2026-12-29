@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Visio Diagrams: Adding Hyperlinks to Shapes using Aspose.Diagram Java
 
 ## Introduction
@@ -236,7 +233,3 @@ By following this guide, you've learned how to load Visio files, access specific
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 With this tutorial, you're equipped to enhance your Visio diagrams with hyperlinks, adding a new dimension of interactivity and efficiency to your projects. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

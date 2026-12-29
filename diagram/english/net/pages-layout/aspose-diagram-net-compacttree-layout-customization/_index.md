@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram .NET: Implementing CompactTree Layout with Directional Customization
 
 ## Introduction
@@ -187,7 +184,3 @@ By following this guide, you’ve learned how to implement CompactTree layouts w
 - **Support**: Join discussions and get help at [Aspose Forum](https://forum.aspose.com/c/diagram/10).
 
 With this guide, you’re now equipped to leverage Aspose.Diagram .NET for creating sophisticated diagrams with ease. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

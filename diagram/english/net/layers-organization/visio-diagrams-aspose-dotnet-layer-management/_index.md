@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Implement Layering in Visio Diagrams Using Aspose.Diagram .NET
 
 ## Introduction
@@ -209,7 +206,3 @@ A5: Refer to the documentation and community forums for solutions and guidance.
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 This guide should help you implement Aspose.Diagram .NET effectively for layering in Visio diagrams, enhancing both your workflow and diagram quality.
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

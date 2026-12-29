@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram .NET: Enhance Your Visio Diagrams by Setting Connector Appearance
 
 ## Introduction
@@ -171,7 +168,3 @@ By following this guide, you've learned how to effectively adjust connector appe
 - **Temporary License:** Apply for a temporary license through [this link](https://purchase.aspose.com/temporary-license/)
 
 Embark on your journey to mastering diagram manipulation with Aspose.Diagram today, and transform how you create and manage Visio documents!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

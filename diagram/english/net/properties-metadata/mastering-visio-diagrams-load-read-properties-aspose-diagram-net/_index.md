@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Visio Diagrams: Load and Read Properties Using Aspose.Diagram .NET
 
 ## Introduction
@@ -188,7 +185,3 @@ Ready to get started? Implement these steps in your projects and see how they ca
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey to mastering Visio file manipulations with Aspose.Diagram and elevate the efficiency of your .NET applications today!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

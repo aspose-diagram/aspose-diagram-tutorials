@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Visio Diagrams with Aspose.Diagram Java: Loading and Accessing Shapes
 
 Visio diagrams are essential tools for visualizing complex data structures, workflows, and system architectures. However, extracting and manipulating specific shapes programmatically can be challenging without the right tools. This tutorial will guide you through using Aspose.Diagram for Java to load a Visio (.vsdx) file and access its shapes with ease.
@@ -213,7 +210,3 @@ Explore more features of the Aspose.Diagram library or integrate it with other s
 - **Support:** Join the [Aspose Forum](https://forum.aspose.com/c/diagram/10) for community and support assistance.
 
 By following this guide, you're now equipped to handle Visio diagrams programmatically in Java, enhancing your applications' capabilities with Aspose.Diagram. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

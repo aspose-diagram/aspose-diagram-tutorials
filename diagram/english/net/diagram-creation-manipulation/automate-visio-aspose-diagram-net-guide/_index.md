@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Microsoft Office Interop with Aspose.Diagram .NET: Automate Visio Tasks
 
 ## Introduction
@@ -249,7 +246,3 @@ Ready to take it further? Explore more advanced features or consider integrating
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Dive into your next Visio automation project with confidence and harness the full potential of Aspose.Diagram for .NET!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

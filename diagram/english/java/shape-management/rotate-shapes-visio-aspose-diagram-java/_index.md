@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Rotating Visio Shapes with Aspose.Diagram for Java
 
 ## Introduction
@@ -176,7 +173,3 @@ We've explored how to rotate a shape in a Visio diagram using Aspose.Diagram for
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 This comprehensive guide should help you get started with rotating Visio shapes using Aspose.Diagram for Java, enhancing your project's capabilities in handling diagrammatic data.
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

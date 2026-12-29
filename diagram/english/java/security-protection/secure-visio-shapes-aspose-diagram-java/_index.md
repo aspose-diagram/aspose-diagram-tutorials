@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Implement Secure Visio Shapes Using Aspose.Diagram for Java: A Comprehensive Guide
 
 ## Introduction
@@ -194,7 +191,3 @@ We've covered loading Visio files, accessing pages and shapes, setting protectio
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you can confidently secure your Visio diagrams with Aspose.Diagram for Java. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

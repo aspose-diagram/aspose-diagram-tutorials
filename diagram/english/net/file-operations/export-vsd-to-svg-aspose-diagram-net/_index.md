@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram .NET: Export VSD Files to SVG
 
 ## Introduction
@@ -192,7 +189,3 @@ Explore other capabilities of Aspose.Diagram or delve deeper into performance op
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Take advantage of these resources to deepen your understanding and tackle any challenges you encounter with Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

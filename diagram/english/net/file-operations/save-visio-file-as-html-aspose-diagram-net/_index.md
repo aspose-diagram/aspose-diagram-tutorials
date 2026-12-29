@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Save a Visio File as HTML Using Aspose.Diagram .NET
 
 ## Introduction
@@ -213,7 +210,3 @@ Next steps include experimenting with different configurations and exploring add
 - [Free Trial and Temporary License](https://releases.aspose.com/diagram/net/)
 
 This comprehensive guide should help you effectively implement Visio to HTML conversions in your .NET applications using Aspose.Diagram. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

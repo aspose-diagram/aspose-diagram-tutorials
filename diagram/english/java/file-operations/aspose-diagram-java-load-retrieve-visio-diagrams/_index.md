@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram Java: Load and Retrieve Visio Diagrams Like a Pro
 
 ## Introduction
@@ -190,7 +187,3 @@ Ready to harness the full potential of Aspose.Diagram? Give it a try and elevate
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey to mastering Aspose.Diagram Java today and transform how you handle Visio diagrams in your projects!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

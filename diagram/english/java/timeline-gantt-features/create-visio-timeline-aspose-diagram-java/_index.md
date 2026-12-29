@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Create a Visio Diagram Timeline Using Aspose.Diagram Java
 
 ## Introduction
@@ -213,7 +210,3 @@ A: Absolutely. You can programmatically create diagrams from scratch or modify e
 - **Free Trial:** [Start with a free trial license](https://releases.aspose.com/diagram/java/)
 - **Temporary License:** [Request a temporary license](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Join the Aspose Forum for questions](https://forum.aspose.com/c/diagram/10)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

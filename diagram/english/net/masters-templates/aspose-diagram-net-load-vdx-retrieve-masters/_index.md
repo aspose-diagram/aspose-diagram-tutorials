@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram .NET: Loading and Retrieving Masters from VDX Files
 
 ## Introduction
@@ -183,7 +180,3 @@ Ready to take your diagram handling capabilities to the next level? Implement th
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this comprehensive guide, you'll be well-equipped to handle diagrams in .NET applications with Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

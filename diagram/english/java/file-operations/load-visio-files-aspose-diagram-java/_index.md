@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load Visio Files with Aspose.Diagram Java: A Comprehensive Tutorial
 
 ## Introduction
@@ -175,7 +172,3 @@ Ready to try it out? Implement the solution in your next Java application today!
 - [Free Trial and Temporary License](https://releases.aspose.com/diagram/java/)
 
 Explore these resources to deepen your understanding of Aspose.Diagram and its capabilities in Java applications. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

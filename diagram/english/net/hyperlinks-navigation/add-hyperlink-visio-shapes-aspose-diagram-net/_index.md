@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Add a Hyperlink to a Visio Shape Using Aspose.Diagram .NET
 
 ## Introduction
@@ -190,7 +187,3 @@ A: Visit [Aspose's official documentation](https://reference.aspose.com/diagram/
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey to create more interactive and functional Visio diagrams with Aspose.Diagram .NET today!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

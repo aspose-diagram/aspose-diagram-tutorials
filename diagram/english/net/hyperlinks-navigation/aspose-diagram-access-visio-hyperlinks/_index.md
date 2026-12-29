@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial: Loading and Accessing Hyperlinks from a Visio Diagram Using Aspose.Diagram .NET
 
 ## Introduction
@@ -196,7 +193,3 @@ As next steps, consider exploring additional functionalities of Aspose.Diagram, 
 - **Temporary License:** [Apply for Temporary License](https://purchase.aspose.com/temporary-license/)
 
 By following this comprehensive guide, you should now feel confident in implementing hyperlink access functionality within your Visio diagrams using Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

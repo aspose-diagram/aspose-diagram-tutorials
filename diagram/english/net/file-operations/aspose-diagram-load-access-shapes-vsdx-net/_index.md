@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Access Shapes in a VSDX Diagram using Aspose.Diagram .NET
 
 ## Introduction
@@ -162,7 +159,3 @@ By following this guide, you’ve learned how to load a Visio (.vsdx) file and a
 - **Support**: [Aspose Forums](https://forum.aspose.com/c/diagram/10)
 
 Explore these resources to enhance your understanding and application of Aspose.Diagram for .NET in your projects!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

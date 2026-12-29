@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram Java: Adding a Window Element to Your Visio Diagram
 
 ## Introduction
@@ -193,7 +190,3 @@ You've now mastered how to add a window element to your Visio diagram using Aspo
 - [Community Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Start implementing Aspose.Diagram today to revolutionize your Visio diagram management and customization!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

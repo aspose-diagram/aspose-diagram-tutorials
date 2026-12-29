@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Read User-Defined Cells in Visio Shapes Using Aspose.Diagram .NET
 
 ## Introduction
@@ -187,7 +184,3 @@ Ready to take your skills further? Dive into the [Aspose.Diagram documentation](
 - **Support:** Reach out to the community or Aspose support through their forum.
 
 This comprehensive guide should equip you with the knowledge and skills to effectively read user-defined cells in Visio shapes using Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

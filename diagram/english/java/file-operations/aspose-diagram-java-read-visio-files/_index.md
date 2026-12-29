@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram Java: Reading Various Visio File Formats
 
 ## Introduction
@@ -281,7 +278,3 @@ In this tutorial, you've learned how to effectively use Aspose.Diagram for Java 
 - **Support**: Engage with the community on the [Aspose Forum](https://forum.aspose.com/c/diagram/10).
 
 Embark on your journey to master Visio file handling in Java today!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

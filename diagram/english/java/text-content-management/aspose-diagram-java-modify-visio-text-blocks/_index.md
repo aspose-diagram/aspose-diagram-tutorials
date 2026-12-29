@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Visio Diagrams: Load and Modify Shape Text Blocks with Aspose.Diagram Java
 
 ## Introduction
@@ -213,7 +210,3 @@ You've now mastered the essentials of loading and modifying shape text blocks in
 - **Support**: Join the [Aspose Forum for Assistance](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey to automate and enhance Visio diagramming today with Aspose.Diagram Java!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

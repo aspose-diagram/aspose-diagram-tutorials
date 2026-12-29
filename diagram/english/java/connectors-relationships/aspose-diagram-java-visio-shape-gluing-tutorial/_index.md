@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram Java: Seamlessly Gluing Shapes in Visio Diagrams
 
 ## Introduction
@@ -178,7 +175,3 @@ By leveraging Aspose.Diagram for Java, you've unlocked a powerful suite of tools
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey to mastering Aspose.Diagram for Java today, and transform how you interact with Visio diagrams in your projects!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

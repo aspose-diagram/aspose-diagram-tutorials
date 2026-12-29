@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementing Load Visio Diagram with Aspose.Diagram in .NET: A Practical Guide
 
 ## Introduction
@@ -169,7 +166,3 @@ Ready to take the next step? Try implementing these solutions and see how they c
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey to mastering Visio diagram automation with Aspose.Diagram for .NET, and streamline your workflow like never before!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

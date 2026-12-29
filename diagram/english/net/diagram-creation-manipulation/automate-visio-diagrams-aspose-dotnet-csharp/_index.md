@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Add and Customize Shapes in Visio Diagrams Using Aspose.Diagram .NET
 
 ## Introduction
@@ -240,7 +237,3 @@ You've now learned how to add and customize shapes in Visio diagrams using Aspos
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Now that you're equipped with these insights, go ahead and experiment with Aspose.Diagram for .NET to streamline your Visio diagramming tasks!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

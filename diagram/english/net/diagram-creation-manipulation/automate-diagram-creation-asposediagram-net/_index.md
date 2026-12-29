@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Manipulate Diagrams with Aspose.Diagram for .NET
 
 ## Introduction
@@ -238,7 +235,3 @@ By now, you should be comfortable creating and manipulating diagrams using Aspos
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Start implementing Aspose.Diagram today to take your diagrammatic capabilities to the next level!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

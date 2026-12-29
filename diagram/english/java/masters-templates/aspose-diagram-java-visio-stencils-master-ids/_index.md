@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Utilize Aspose.Diagram Java for Loading Visio Stencils and Checking Master IDs
 
 ## Introduction
@@ -170,7 +167,3 @@ Try implementing these solutions in your next project, and explore the full pote
 - **Support Forum**: Get help from the community on the Aspose forum [here](https://forum.aspose.com/c/diagram/10).
 
 By following this tutorial, you're now equipped to enhance your Java applications with robust Visio file management capabilities using Aspose.Diagram!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

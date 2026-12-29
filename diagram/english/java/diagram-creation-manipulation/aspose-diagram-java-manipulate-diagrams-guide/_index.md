@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering the Art of Diagram Manipulation: A Comprehensive Guide to Using Aspose.Diagram Java
 
 Welcome to this comprehensive guide where we dive deep into manipulating diagrams using the powerful Aspose.Diagram library in Java. If you’ve ever found yourself struggling with diagram automation and customization, this tutorial is tailored for you. We will walk through loading a VSDX file, modifying timeline shapes, setting time periods, formatting dates, refreshing timelines, and saving your changes—all seamlessly integrated into your Java application.
@@ -178,7 +175,3 @@ By mastering these techniques, you’re now equipped to handle complex diagram m
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 With this guide, you're all set to harness the full potential of Aspose.Diagram for Java in your projects. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram .NET: Load and Save Visio Files as SVG
 
 ## Introduction
@@ -185,7 +182,3 @@ You've now mastered the basics of loading and saving Visio diagrams as SVG using
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Feel free to explore these resources for more in-depth guidance and support. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Java Visio Diagrams: Load and Access Layers with Aspose.Diagram
 
 ## Introduction
@@ -186,7 +183,3 @@ A: You can access extensive documentation and community forums provided by Aspos
 - **Support Forum**: [Visit Aspose Support](https://forum.aspose.com/c/diagram/10)
 
 With this comprehensive guide, you're now equipped to handle Visio diagrams in your Java projects using the Aspose.Diagram library. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

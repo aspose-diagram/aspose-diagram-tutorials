@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comprehensive Guide to Loading and Saving Diagrams with Aspose.Diagram for Java
 
 ## Introduction
@@ -208,7 +205,3 @@ Ready to take your diagram handling capabilities to the next level? Try implemen
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you can leverage the power of Aspose.Diagram for Java to enhance your applications' diagram handling capabilities. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

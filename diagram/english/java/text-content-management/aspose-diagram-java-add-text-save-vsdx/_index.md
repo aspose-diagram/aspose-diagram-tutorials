@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram for Java: Adding Text and Saving as VSDX
 
 ## Introduction
@@ -201,7 +198,3 @@ Ready to dive deeper? Implement these techniques in your projects today!
 - [Free Trial and Temporary License](https://releases.aspose.com/diagram/java/)
 
 Feel free to reach out on the [Aspose Forum](https://forum.aspose.com/c/diagram/10) for support or further questions. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

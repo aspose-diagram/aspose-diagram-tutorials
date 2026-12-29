@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Add a Page-Level Comment in Visio Using Aspose.Diagram .NET
 
 ## Introduction
@@ -181,7 +178,3 @@ For further reading and resources:
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Feel free to explore these resources and expand your knowledge on using Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

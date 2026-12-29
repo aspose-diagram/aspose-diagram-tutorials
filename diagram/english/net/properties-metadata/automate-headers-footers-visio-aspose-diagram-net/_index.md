@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Modify Headers and Footers in a Visio Diagram Using Aspose.Diagram .NET
 
 ## Introduction
@@ -207,7 +204,3 @@ We encourage you to experiment with these techniques in your own applications!
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 This tutorial aimed to provide a clear, step-by-step guide for modifying Visio headers and footers using Aspose.Diagram for .NET. By following these instructions, you can enhance your document management processes effectively.
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

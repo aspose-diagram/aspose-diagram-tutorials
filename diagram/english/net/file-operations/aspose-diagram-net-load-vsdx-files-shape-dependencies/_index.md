@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram .NET: Loading VSDX Files and Retrieving Shape Dependencies
 
 ## Introduction
@@ -182,7 +179,3 @@ Try implementing this solution in your projects today and experience the power o
 - **Temporary License**: [Apply for Temporary License](https://purchase.aspose.com/temporary-license/)
 
 By following this comprehensive guide, you'll be well-equipped to leverage the powerful features of Aspose.Diagram for .NET in your projects. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

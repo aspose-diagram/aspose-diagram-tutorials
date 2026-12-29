@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Diagram Optimization: Remove Unused Styles with Aspose.Diagram .NET
 
 ## Introduction
@@ -192,7 +189,3 @@ A5: The [Aspose forum](https://forum.aspose.com/c/diagram/10) is a great place t
 ---
 
 By following this comprehensive tutorial and utilizing Aspose.Diagram, you can effectively optimize your diagrams for better performance and efficiency in .NET applications. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

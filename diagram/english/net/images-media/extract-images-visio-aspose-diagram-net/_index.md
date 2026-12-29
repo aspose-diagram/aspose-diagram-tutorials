@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Extract Images from a VSD Diagram Page Using Aspose.Diagram .NET
 
 ## Introduction
@@ -191,7 +188,3 @@ Ready to dive in? Try implementing the solution in your next project!
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this comprehensive guide, you should now be well-equipped to extract images from VSD diagrams using Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

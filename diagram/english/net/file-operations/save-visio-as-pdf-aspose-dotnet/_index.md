@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Title: Mastering Aspose.Diagram .NET: Save Visio Diagrams as PDF with Advanced Options
 
 ## Introduction
@@ -206,7 +203,3 @@ In this tutorial, you’ve learned how to leverage Aspose.Diagram for .NET to sa
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10) 
 
 This comprehensive guide equips you with the knowledge to effectively use Aspose.Diagram for .NET, enhancing your document handling capabilities.
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

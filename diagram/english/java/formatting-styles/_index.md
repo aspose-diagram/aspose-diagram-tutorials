@@ -4,9 +4,7 @@ description: "Complete tutorials for applying formatting, styles, themes, and vi
 weight: 12
 url: "/java/formatting-styles/"
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Visio Formatting and Styling Tutorials for Aspose.Diagram Java
 
 Learn how to create visually appealing Visio diagrams with our Aspose.Diagram Java formatting tutorials. These detailed guides demonstrate how to apply and manage shape styles, work with fill and line formatting, implement gradient effects, apply themes, and control visual appearance programmatically. Each tutorial includes working Java code examples that show how to create professional-looking diagrams with consistent styling that enhances information presentation and maintains visual coherence.
@@ -30,7 +28,3 @@ Learn how to load and style Visio diagrams using Aspose.Diagram for Java. This g
 - [Aspose.Diagram Forum](https://forum.aspose.com/c/diagram)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

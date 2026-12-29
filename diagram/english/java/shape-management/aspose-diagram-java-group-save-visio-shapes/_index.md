@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram Java: How to Group and Save Visio Shapes
 
 ## Introduction
@@ -281,7 +278,3 @@ You now have a solid understanding of how to group and save Visio shapes using A
 - **Support and Community Forum**: [Aspose.Diagram Support](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you can effectively use Aspose.Diagram for Java to streamline your Visio diagram tasks. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

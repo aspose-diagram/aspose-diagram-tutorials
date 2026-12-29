@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram .NET: Load, Modify, and Save Visio Diagrams
 
 ## Introduction
@@ -189,7 +186,3 @@ By now, you should feel confident loading, modifying, and saving Visio diagrams 
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Now that you have all the tools and knowledge, start enhancing your Visio diagrams today with Aspose.Diagram for .NET!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram Java: Setting Custom Font Directories and Saving Visio Diagrams as PDF
 
 ## Introduction
@@ -203,7 +200,3 @@ Ready to put what you've learned into practice? Try implementing these technique
 - **Support Forum**: [Aspose.Diagram Community Forum](https://forum.aspose.com/c/diagram/10)
 
 We hope you found this tutorial helpful. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

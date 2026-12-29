@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram .NET: Loading and Saving Visio Diagrams
 
 ## Introduction
@@ -203,7 +200,3 @@ To further enhance your understanding, explore the [Aspose.Diagram documentation
 - **Temporary License:** [Apply for It](https://purchase.aspose.com/temporary-license/)
 
 With this comprehensive guide, you're now equipped to tackle Visio diagram automation using Aspose.Diagram. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

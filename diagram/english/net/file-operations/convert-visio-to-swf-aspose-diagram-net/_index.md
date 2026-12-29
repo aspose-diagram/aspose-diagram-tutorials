@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial: Implementing Aspose.Diagram .NET to Save Visio Files as SWF
 
 ## Introduction
@@ -183,7 +180,3 @@ A: Aspose offers [comprehensive support](https://forum.aspose.com/c/diagram/10) 
 - **Licensing Options:** Learn more about purchasing or obtaining a free trial license at [Aspose Licensing](https://purchase.aspose.com/buy).
 
 Embark on your journey with Aspose.Diagram today and unlock new potentials for diagram management and sharing!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

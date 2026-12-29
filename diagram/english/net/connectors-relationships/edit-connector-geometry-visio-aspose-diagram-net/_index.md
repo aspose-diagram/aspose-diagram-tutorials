@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Connector Geometry Editing in Visio Diagrams with Aspose.Diagram .NET
 
 ## Introduction
@@ -211,7 +208,3 @@ A5: The Aspose forums are a great resource for troubleshooting and community sup
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you've equipped yourself with the knowledge to efficiently edit connector geometry in Visio diagrams using Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

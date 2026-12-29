@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Create and Style Diagrams Effortlessly with Aspose.Diagram for .NET
 
 ## Introduction
@@ -253,7 +250,3 @@ For more information and tools, visit:
 - [Free Trial](https://releases.aspose.com/diagram/net/)
 - [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Community Support](https://forum.aspose.com/c/diagram/10)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

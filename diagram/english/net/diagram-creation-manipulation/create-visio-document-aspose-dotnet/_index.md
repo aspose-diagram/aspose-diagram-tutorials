@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create a New Visio Document Using Aspose.Diagram .NET
 
 ## Introduction
@@ -180,7 +177,3 @@ A: Yes, you can load existing Visio documents into `Diagram` objects and modify 
 - **Support Forum**: [Aspose Support](https://forum.aspose.com/c/diagram/10)
 
 This comprehensive tutorial equips you to create Visio documents efficiently using Aspose.Diagram for .NET, allowing for seamless integration into your development workflows.
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

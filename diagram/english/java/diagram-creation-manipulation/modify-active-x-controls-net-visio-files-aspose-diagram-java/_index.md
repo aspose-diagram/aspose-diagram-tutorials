@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Modify ActiveX Controls in .NET Visio Files using Aspose.Diagram for Java
 
 ## Introduction
@@ -270,7 +267,3 @@ Explore more about Aspose.Diagram through these resources:
 - **Support Forum:** [Aspose Support](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey to mastering Visio diagram automation with Aspose.Diagram for Java, and take your projects to the next level!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

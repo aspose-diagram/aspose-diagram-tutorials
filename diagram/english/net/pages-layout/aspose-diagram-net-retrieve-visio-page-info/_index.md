@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comprehensive Guide to Retrieving Visio Page Information Using Aspose.Diagram .NET
 
 ## Introduction
@@ -182,7 +179,3 @@ By following this guide, you should now be able to retrieve and utilize page inf
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 We hope this guide has been helpful. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Title: Mastering Aspose.Diagram .NET to Create and Save a Visio Diagram
 
 ## Introduction
@@ -195,7 +192,3 @@ To delve deeper, explore these resources:
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey to create dynamic Visio diagrams with ease using Aspose.Diagram for .NET!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

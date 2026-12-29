@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram .NET: Changing Shape Size in Visio Documents
 
 ## Introduction
@@ -171,7 +168,3 @@ Ready to give it a try? Implement these changes in your projects and see how the
 - **Support Forum:** [Join Discussion](https://forum.aspose.com/c/diagram/10)
 
 This tutorial should help you seamlessly integrate Aspose.Diagram .NET into your projects, empowering you to manage Visio documents with enhanced control and efficiency. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

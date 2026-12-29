@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Create an SEO-rich Tutorial: How to Use Aspose.Diagram Java to Convert VSDX to PDF with Encryption
 
 ## Introduction
@@ -252,7 +249,3 @@ Try implementing these techniques in your projects and explore how they can be i
 - **Support Forum:** [Aspose Diagram Community](https://forum.aspose.com/c/diagram/10)
 
 By leveraging these resources and following this comprehensive guide, you are well-equipped to convert VSDX files into secure PDFs using Aspose.Diagram Java. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

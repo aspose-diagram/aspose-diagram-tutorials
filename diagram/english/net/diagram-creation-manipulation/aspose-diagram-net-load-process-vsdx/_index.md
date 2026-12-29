@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comprehensive Guide to Loading and Processing VSDX Diagrams with Aspose.Diagram for .NET
 
 ## Introduction
@@ -187,7 +184,3 @@ Next steps could include exploring additional file formats supported by Aspose.D
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you're well on your way to mastering diagram processing in .NET with Aspose.Diagram. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

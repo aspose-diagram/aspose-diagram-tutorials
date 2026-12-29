@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Export a VSD File to SWF Format Without Viewer Using Aspose.Diagram .NET
 
 ## Introduction
@@ -173,7 +170,3 @@ As the next step, consider exploring further features of Aspose.Diagram such as 
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Try implementing this solution in your project and explore the vast capabilities of Aspose.Diagram for .NET!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

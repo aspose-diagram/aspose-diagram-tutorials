@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Implement 3D Rotation Effects in Visio Diagrams using Aspose.Diagram .NET
 
 ## Introduction
@@ -169,7 +166,3 @@ Ready to try it out? Implement this solution in your next project and elevate yo
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 This tutorial aimed to be comprehensive, ensuring you can implement 3D rotation effects in your Visio diagrams with ease. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Display VSDX Shape Properties Using Aspose.Diagram .NET
 
 ## Introduction
@@ -180,7 +177,3 @@ A5: While Aspose.Diagram is designed to handle large files, performance may vary
 - **Support Forum**: [Aspose Diagram Support](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you're now equipped to integrate Visio file manipulation into your .NET applications using Aspose.Diagram. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

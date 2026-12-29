@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comprehensive Guide to Modifying Visio Drawings Using Aspose.Diagram for Java
 
 ## Introduction
@@ -221,7 +218,3 @@ You've now mastered how to load, modify, and save Microsoft Visio drawings using
 - **Support Forum:** [Aspose Support Community](https://forum.aspose.com/c/diagram/10)
 
 With this guide, you're equipped to tackle any Visio manipulation task using Aspose.Diagram for Java. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial: Export Visio Diagrams to XPS Using Aspose.Diagram Java
 
 ## Introduction
@@ -153,7 +150,3 @@ As next steps, consider exploring other features offered by Aspose.Diagram or in
 - **Temporary License**: Request one to evaluate the full features [here](https://purchase.aspose.com/temporary-license/)
 
 With this comprehensive guide, you're now well-equipped to implement and leverage the power of Aspose.Diagram for Java in your projects. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

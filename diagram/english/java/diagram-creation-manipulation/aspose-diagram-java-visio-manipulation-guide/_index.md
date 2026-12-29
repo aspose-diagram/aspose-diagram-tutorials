@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Visio Diagram Manipulation with Aspose.Diagram Java
 
 Are you looking to automate or enhance your interaction with Microsoft Visio diagrams using Java? In this comprehensive tutorial, we'll guide you through loading and accessing shapes within a Visio diagram using Aspose.Diagram for Java. By the end of this article, you will have learned how to seamlessly integrate these powerful features into your projects.
@@ -253,7 +250,3 @@ To further enhance your skills, consider exploring additional Aspose.Diagram fea
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 Embark on your journey to mastering Visio diagram manipulation with Aspose.Diagram for Java today!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

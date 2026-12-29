@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Process VSDX Diagrams Using Aspose.Diagram Java
 
 ## Introduction
@@ -221,7 +218,3 @@ Ready to dive deeper? Check out [Aspose's comprehensive documentation](https://r
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 Feel free to explore these resources as you continue your journey with Aspose.Diagram for Java. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Retrieve All Layers from a Visio Diagram Using Aspose.Diagram .NET
 
 ## Introduction
@@ -176,7 +173,3 @@ You’ve now learned how to retrieve all layers from a Visio diagram using Aspos
 - **Support**: https://forum.aspose.com/c/diagram/10
 
 With this guide, you’re well-equipped to leverage the power of Aspose.Diagram for .NET in your projects. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

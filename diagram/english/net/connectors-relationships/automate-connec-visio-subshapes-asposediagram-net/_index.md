@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Connect Visio Subshapes with Aspose.Diagram .NET: A Comprehensive Guide
 
 ## Introduction
@@ -194,7 +191,3 @@ Next steps include exploring other features of the Aspose.Diagram library or int
 - [Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By leveraging Aspose.Diagram for .NET, you can significantly enhance your Visio file manipulation capabilities, streamlining processes and increasing efficiency in various applications.
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

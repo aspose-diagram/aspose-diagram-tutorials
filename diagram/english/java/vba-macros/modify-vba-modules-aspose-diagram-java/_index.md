@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering VBA Module Modification in Visio Files with Aspose.Diagram for Java
 
 Visio diagrams are powerful tools that integrate seamlessly into business workflows, often enhanced by custom Visual Basic for Applications (VBA) code. However, managing and updating this VBA code can be challenging without the right tools. This tutorial will guide you through using Aspose.Diagram for Java to load, modify, and save VBA modules in Visio files efficiently.
@@ -160,7 +157,3 @@ With this tutorial, you’ve learned how to modify VBA modules in Visio files us
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By mastering these techniques, you'll enhance your ability to manage and automate Visio diagrams effectively within Java applications.
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

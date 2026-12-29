@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram .NET: Iterating Through Window Elements in a Visio Diagram
 
 ## Introduction
@@ -181,7 +178,3 @@ To further explore what Aspose.Diagram can offer, consider delving into its exte
 - **Support**: https://forum.aspose.com/c/diagram/10
 
 We hope this tutorial was helpful in getting you started with Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

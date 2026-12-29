@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Apply Metered License Keys with Aspose.Diagram for Java
 
 ## Introduction
@@ -174,7 +171,3 @@ Try implementing the solution discussed here within a small project to get comfo
 - [Free Trial and Temporary Licenses](https://releases.aspose.com/diagram/java/)
 
 Explore these resources to deepen your understanding of Aspose.Diagram and enhance your Java applications with powerful diagramming capabilities.
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Customize Diagrams Using Aspose.Diagram Java
 
 ## Introduction
@@ -257,7 +254,3 @@ Try implementing these solutions today and unlock new possibilities for your Jav
 - **Support**: [Join the Aspose Forum](https://forum.aspose.com/c/diagram/10)
 
 Implement these techniques to enhance your Java projects with dynamic and customizable diagrams using Aspose.Diagram!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

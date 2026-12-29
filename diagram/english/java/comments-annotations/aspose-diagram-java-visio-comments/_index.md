@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram Java: Adding Page-Level Comments to Visio Diagrams
 
 ## Introduction
@@ -189,7 +186,3 @@ Throughout this tutorial, we've explored how to load a Visio diagram, add page-l
 - [Free Trial and Temporary License Information](https://releases.aspose.com/diagram/java/)
 
 With this guide, you're well-equipped to handle Visio diagrams programmatically using Aspose.Diagram for Java. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

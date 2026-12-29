@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Visio Diagram Manipulation with Aspose.Diagram for Java
 
 ## Introduction
@@ -253,7 +250,3 @@ Ready to take the next step? Dive deeper into Aspose.Diagram's [documentation](h
 - **Support and Community**: Engage with other users and seek support via the [Aspose Forum](https://forum.aspose.com/c/diagram/10).
 
 We hope this guide empowers you to leverage Aspose.Diagram for Java effectively. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

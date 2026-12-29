@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Access VSD Diagram Connectors using Aspose.Diagram Java
 
 ## Introduction
@@ -174,7 +171,3 @@ By following this guide, you've learned how to load a VSD file using Aspose.Diag
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following these guidelines, you're well on your way to efficiently managing Visio diagrams within your Java applications using Aspose.Diagram. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

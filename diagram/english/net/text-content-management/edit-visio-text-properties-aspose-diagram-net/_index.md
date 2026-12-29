@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Diagram .NET: Edit Visio Shape Text Properties
 
 ## Introduction
@@ -224,7 +221,3 @@ Use try-catch blocks to manage any unexpected errors during diagram processing.
 - **Support**: [Aspose Forum for Diagram](https://forum.aspose.com/c/diagram/10)
 
 This comprehensive guide empowers you to effectively use Aspose.Diagram for .NET, enhancing your Visio diagram management skills. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

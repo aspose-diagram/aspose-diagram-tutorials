@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Implement Aspose.Diagram Java: Load and Export Stencil Icons
 
 In today's fast-paced digital world, visual representation of data is essential. Whether you're creating technical diagrams or business process flows, using stencils can significantly streamline your workflow. However, managing these stencil files effectively often poses a challenge—especially when it comes to loading them into applications and exporting specific icons for further use. This comprehensive tutorial will guide you through implementing Aspose.Diagram Java to load a stencil file and export its icons efficiently.
@@ -182,7 +179,3 @@ In this tutorial, we've explored how to load a stencil file and export its icons
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 This tutorial aimed to provide a clear, step-by-step guide for implementing Aspose.Diagram Java features. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

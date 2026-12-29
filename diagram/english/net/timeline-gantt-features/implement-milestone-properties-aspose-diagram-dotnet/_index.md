@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Implement Set Milestone Properties with Aspose.Diagram for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -207,7 +204,3 @@ To deepen your understanding, explore additional features offered by Aspose.Diag
 - [Aspose Support Forum](https://forum.aspose.com/c/diagram/10)
 
 By following this guide, you now have the tools and knowledge to effectively implement milestone properties in timeline diagrams using Aspose.Diagram for .NET. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

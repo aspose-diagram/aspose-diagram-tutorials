@@ -4,9 +4,7 @@ description: "Complete tutorials for implementing diagram protection, shape lock
 weight: 18
 url: "/java/security-protection/"
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Visio Security and Protection Tutorials for Aspose.Diagram Java
 
 Learn to secure Visio diagrams with our comprehensive Aspose.Diagram security tutorials for Java developers. These detailed guides demonstrate how to implement diagram-level protection, apply shape-level security, manage editing permissions, and control access to diagram elements programmatically. Each tutorial provides working Java code examples for common security scenarios, helping you build applications that maintain diagram integrity and protect sensitive information while supporting appropriate collaboration workflows.
@@ -27,7 +25,3 @@ Learn how to protect shapes in Microsoft Visio diagrams using Aspose.Diagram for
 - [Aspose.Diagram Forum](https://forum.aspose.com/c/diagram)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

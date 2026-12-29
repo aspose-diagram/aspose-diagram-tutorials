@@ -13,9 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Modify Visio Files Using Aspose.Diagram .NET
 
 ## Introduction
@@ -241,7 +238,3 @@ We encourage you to implement these techniques and explore the full capabilities
 - **Support Forum:** [Aspose Support Community](https://forum.aspose.com/c/diagram/10)
 
 Explore these resources to deepen your understanding and capabilities with Aspose.Diagram for .NET. If you have any questions or need further assistance, the Aspose community is there to help!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
