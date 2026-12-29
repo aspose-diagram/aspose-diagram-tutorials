@@ -1,5 +1,5 @@
 ---
-title: "Add Windows to Visio Diagrams with Aspose.Diagram .NET&#58; A Developer's Guide"
+title: "Add Windows to Visio Diagrams with Aspose.Diagram .NET: A Developer's Guide"
 description: "Learn how to programmatically enhance your Visio diagrams by adding windows using Aspose.Diagram for .NET. This guide covers integration, file manipulation, and element addition."
 date: "2025-06-06"
 weight: 1

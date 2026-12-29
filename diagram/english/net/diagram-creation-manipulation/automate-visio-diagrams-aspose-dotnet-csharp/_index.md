@@ -1,5 +1,5 @@
 ---
-title: "Automate Visio Diagrams with Aspose.Diagram in C#&#58; Add & Customize Shapes"
+title: "Automate Visio Diagrams with Aspose.Diagram in C#: Add & Customize Shapes"
 description: "Learn how to automate and customize shapes in Microsoft Visio diagrams using Aspose.Diagram for .NET. Enhance your diagrammatic workflows efficiently with this guide."
 date: "2025-06-06"
 weight: 1

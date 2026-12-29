@@ -1,5 +1,5 @@
 ---
-title: "Automate Visio Diagrams&#58; Save as PDF & VDX with Aspose.Diagram"
+title: "Automate Visio Diagrams: Save as PDF & VDX with Aspose.Diagram"
 description: "Learn to automate Microsoft Visio tasks using Aspose.Diagram for .NET. Streamline diagram exports into PDF and VDX formats effortlessly."
 date: "2025-06-06"
 weight: 1

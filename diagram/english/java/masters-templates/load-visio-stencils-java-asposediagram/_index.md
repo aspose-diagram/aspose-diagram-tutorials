@@ -1,5 +1,5 @@
 ---
-title: "Load Visio Stencils in Java with Aspose.Diagram&#58; A Developer's Guide"
+title: "Load Visio Stencils in Java with Aspose.Diagram: A Developer's Guide"
 description: "Learn how to efficiently load and manage Visio stencil files (VSS) using Aspose.Diagram for Java. Enhance your application's diagram handling capabilities today."
 date: "2025-06-06"
 weight: 1

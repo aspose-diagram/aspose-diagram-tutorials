@@ -1,5 +1,5 @@
 ---
-title: "Learn Aspose.Diagram for Java&#58; Master Visio Diagrams Programmatically (Visio VSDX)"
+title: "Learn Aspose.Diagram for Java: Master Visio Diagrams Programmatically (Visio VSDX)"
 description: "Unlock the power of Aspose.Diagram for Java to load, analyze, and manipulate Visio diagrams with ease. Learn essential techniques in this comprehensive tutorial."
 date: "2025-06-06"
 weight: 1

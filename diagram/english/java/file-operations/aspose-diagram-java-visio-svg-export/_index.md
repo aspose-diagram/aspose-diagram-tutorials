@@ -1,5 +1,5 @@
 ---
-title: "Selective SVG Export from Visio with Aspose.Diagram for Java&#58; Step-by-Step Guide"
+title: "Selective SVG Export from Visio with Aspose.Diagram for Java: Step-by-Step Guide"
 description: "Learn how to export specific shapes from Visio files as SVG using Aspose.Diagram for Java. Streamline your workflow by mastering selective shape exports."
 date: "2025-06-06"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Automate Visio Diagrams in Java with Aspose.Diagram&#58; Layer Access Guide"
+title: "Automate Visio Diagrams in Java with Aspose.Diagram: Layer Access Guide"
 description: "Learn to automate and manage complex Visio diagrams using Aspose.Diagram for Java. Master loading, accessing layers, and enhancing workflows efficiently."
 date: "2025-06-06"
 weight: 1

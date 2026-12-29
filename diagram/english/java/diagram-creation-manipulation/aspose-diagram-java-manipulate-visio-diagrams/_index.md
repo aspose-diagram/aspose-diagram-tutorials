@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram for Java&#58; Load & Manipulate Visio Diagrams Efficiently"
+title: "Aspose.Diagram for Java: Load & Manipulate Visio Diagrams Efficiently"
 description: "Master loading, manipulating, and exporting Visio diagrams with Aspose.Diagram for Java. Learn how to adjust layouts and save as PDF effortlessly."
 date: "2025-06-06"
 weight: 1

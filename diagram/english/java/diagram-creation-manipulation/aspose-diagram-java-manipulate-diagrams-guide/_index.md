@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram Java&#58; Master Diagram Manipulation & Automation"
+title: "Aspose.Diagram Java: Master Diagram Manipulation & Automation"
 description: "Learn to automate and customize diagrams with Aspose.Diagram in Java. This guide covers loading, modifying timelines, setting dates, and saving VSDX files."
 date: "2025-06-06"
 weight: 1

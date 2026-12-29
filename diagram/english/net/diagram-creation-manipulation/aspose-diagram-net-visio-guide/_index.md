@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram .NET&#58; Load & Save Visio Files Programmatically"
+title: "Aspose.Diagram .NET: Load & Save Visio Files Programmatically"
 description: "Learn how to use Aspose.Diagram for .NET to load and save Visio diagrams efficiently. Perfect for developers needing programmatic diagram handling."
 date: "2025-06-06"
 weight: 1

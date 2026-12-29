@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Diagram .NET&#58; Apply Custom Style Sheets to Diagrams"
+title: "Mastering Aspose.Diagram .NET: Apply Custom Style Sheets to Diagrams"
 description: "Learn how to apply custom style sheets in Aspose.Diagram for .NET to enhance diagram appearance and maintain consistency across your applications."
 date: "2025-06-06"
 weight: 1

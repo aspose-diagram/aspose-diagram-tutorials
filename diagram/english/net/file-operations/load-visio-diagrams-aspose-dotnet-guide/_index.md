@@ -1,5 +1,5 @@
 ---
-title: "Load Visio Diagrams in .NET with Aspose.Diagram&#58; A Step-by-Step Guide"
+title: "Load Visio Diagrams in .NET with Aspose.Diagram: A Step-by-Step Guide"
 description: "Learn how to load and manipulate Visio diagrams in .NET using Aspose.Diagram. This guide covers setup, loading files, and practical applications for developers."
 date: "2025-06-06"
 weight: 1

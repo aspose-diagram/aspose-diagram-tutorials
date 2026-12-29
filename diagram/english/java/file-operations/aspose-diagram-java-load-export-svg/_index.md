@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram Java&#58; Convert Visio to SVG with Ease - Tutorial"
+title: "Aspose.Diagram Java: Convert Visio to SVG with Ease - Tutorial"
 description: "Learn how to load, modify, and export Visio diagrams as SVG using Aspose.Diagram for Java. Enhance your productivity by integrating this powerful library into your projects."
 date: "2025-06-06"
 weight: 1

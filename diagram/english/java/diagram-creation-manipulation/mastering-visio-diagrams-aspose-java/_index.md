@@ -1,5 +1,5 @@
 ---
-title: "Create Visio Diagrams with Aspose.Diagram in Java&#58; A Comprehensive Guide"
+title: "Create Visio Diagrams with Aspose.Diagram in Java: A Comprehensive Guide"
 description: "Learn how to automate Visio diagram creation using Aspose.Diagram for Java. Streamline your workflow by generating VSDX files programmatically."
 date: "2025-06-06"
 weight: 1

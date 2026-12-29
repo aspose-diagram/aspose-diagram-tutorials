@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram .NET&#58; Convert VSD to XPS - Easy Guide"
+title: "Aspose.Diagram .NET: Convert VSD to XPS - Easy Guide"
 description: "Learn how to convert Visio diagrams from VSD to XPS using Aspose.Diagram for .NET. This guide offers step-by-step instructions and best practices for seamless file conversion."
 date: "2025-06-06"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Enhance Visio Diagrams with Aspose.Diagram for .NET&#58; Set Connector Styles"
+title: "Enhance Visio Diagrams with Aspose.Diagram for .NET: Set Connector Styles"
 description: "Learn how to improve your Visio diagrams by setting connector styles using Aspose.Diagram for .NET. Streamline workflow clarity and presentation."
 date: "2025-06-06"
 weight: 1

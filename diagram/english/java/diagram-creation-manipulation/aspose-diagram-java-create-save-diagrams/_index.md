@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram Java&#58; Create & Save Diagrams Efficiently | Tutorial"
+title: "Aspose.Diagram Java: Create & Save Diagrams Efficiently | Tutorial"
 description: "Learn to automate diagram creation in Java using Aspose.Diagram. This guide covers setting up, creating directories, and saving VSDX files effectively."
 date: "2025-06-06"
 weight: 1

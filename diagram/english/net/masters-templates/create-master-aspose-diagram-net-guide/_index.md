@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Diagram .NET&#58; Create Custom Masters with C#"
+title: "Master Aspose.Diagram .NET: Create Custom Masters with C#"
 description: "Learn how to create and manage custom masters in Aspose.Diagram for .NET using C#. Enhance your diagram automation skills with this comprehensive guide."
 date: "2025-06-06"
 weight: 1

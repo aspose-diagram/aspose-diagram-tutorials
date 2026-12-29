@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram .NET&#58; Custom Font Paths in Visio-to-PDF Conversion"
+title: "Aspose.Diagram .NET: Custom Font Paths in Visio-to-PDF Conversion"
 description: "Learn how to specify custom font locations using Aspose.Diagram for .NET, ensuring accurate typography when converting Visio files to PDFs. Preserve your document's intended appearance effortlessly."
 date: "2025-06-06"
 weight: 1

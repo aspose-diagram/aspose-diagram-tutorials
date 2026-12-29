@@ -1,5 +1,5 @@
 ---
-title: "Mastering SVG Conversion in Aspose.Diagram Java&#58; Optimize Save Options"
+title: "Mastering SVG Conversion in Aspose.Diagram Java: Optimize Save Options"
 description: "Learn how to optimize SVG save options with Aspose.Diagram for Java. Set default fonts, specify pages, and more for seamless Visio conversions."
 date: "2025-06-06"
 weight: 1

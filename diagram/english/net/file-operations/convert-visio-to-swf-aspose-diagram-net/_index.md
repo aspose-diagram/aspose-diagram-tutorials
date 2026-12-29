@@ -1,5 +1,5 @@
 ---
-title: "Convert Visio to SWF with Aspose.Diagram .NET&#58; A Developer's Guide"
+title: "Convert Visio to SWF with Aspose.Diagram .NET: A Developer's Guide"
 description: "Learn how to transform Visio diagrams into SWF format using Aspose.Diagram for .NET. This guide covers essential configurations and troubleshooting tips."
 date: "2025-06-06"
 weight: 1

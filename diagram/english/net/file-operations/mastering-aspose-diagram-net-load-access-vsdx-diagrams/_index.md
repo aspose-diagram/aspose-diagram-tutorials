@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram .NET Tutorial&#58; Load & Access VSDX Diagrams Efficiently"
+title: "Aspose.Diagram .NET Tutorial: Load & Access VSDX Diagrams Efficiently"
 description: "Learn how to load and manipulate VSDX files with Aspose.Diagram for .NET. Streamline your workflow by accessing pages, shapes, and inherited fill properties programmatically."
 date: "2025-06-06"
 weight: 1

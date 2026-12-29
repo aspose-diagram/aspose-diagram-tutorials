@@ -1,5 +1,5 @@
 ---
-title: "How to Detect File Formats with Aspose.Diagram in Java&#58; A Comprehensive Guide"
+title: "How to Detect File Formats with Aspose.Diagram in Java: A Comprehensive Guide"
 description: "Learn how to detect file formats using Aspose.Diagram for Java. This guide covers setup, implementation, and practical applications to streamline diagram processing."
 date: "2025-06-06"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Diagram Java&#58; Load Stencils & Add Shapes in Diagrams"
+title: "Master Aspose.Diagram Java: Load Stencils & Add Shapes in Diagrams"
 description: "Learn how to efficiently load stencils and add shapes using Aspose.Diagram for Java. Enhance your diagram creation process with precise, programmable solutions."
 date: "2025-06-06"
 weight: 1

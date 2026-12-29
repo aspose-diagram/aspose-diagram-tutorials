@@ -1,5 +1,5 @@
 ---
-title: "Automate Visio Diagrams with Java&#58; Aspose.Diagram Guide"
+title: "Automate Visio Diagrams with Java: Aspose.Diagram Guide"
 description: "Learn how to automate Microsoft Visio diagram manipulation using Java and Aspose.Diagram. Streamline your workflow by modifying, saving, and managing complex diagrams efficiently."
 date: "2025-06-06"
 weight: 1

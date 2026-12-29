@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram Java&#58; Load and Manage Visio Files Like a Pro"
+title: "Aspose.Diagram Java: Load and Manage Visio Files Like a Pro"
 description: "Master loading and initializing diagrams with Aspose.Diagram for Java. Learn to manage Visio files efficiently, retrieve font directories, and integrate seamlessly into your projects."
 date: "2025-06-06"
 weight: 1

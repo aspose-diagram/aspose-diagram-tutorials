@@ -1,5 +1,5 @@
 ---
-title: "Automate Visio Diagrams&#58; Connect Shapes Using C# & Aspose.Diagram"
+title: "Automate Visio Diagrams: Connect Shapes Using C# & Aspose.Diagram"
 description: "Learn how to automate connecting shapes in Visio diagrams with C#. This tutorial uses Aspose.Diagram for .NET, guiding you through loading, gluing, and saving diagram components efficiently."
 date: "2025-06-06"
 weight: 1

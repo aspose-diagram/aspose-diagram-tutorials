@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram Java&#58; Load VSD Files in Minutes - A Complete Guide"
+title: "Aspose.Diagram Java: Load VSD Files in Minutes - A Complete Guide"
 description: "Learn to load and manage Visio files with Aspose.Diagram for Java. Step-by-step guide for seamless integration and optimization of diagram handling in your projects."
 date: "2025-06-06"
 weight: 1

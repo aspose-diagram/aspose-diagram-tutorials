@@ -1,5 +1,5 @@
 ---
-title: "Secure Visio Diagrams with Aspose.Diagram for Java&#58; A Comprehensive Guide"
+title: "Secure Visio Diagrams with Aspose.Diagram for Java: A Comprehensive Guide"
 description: "Learn how to protect your Visio diagrams using Aspose.Diagram for Java. This guide covers setup, loading, applying protection settings, and saving in secure formats."
 date: "2025-06-06"
 weight: 1

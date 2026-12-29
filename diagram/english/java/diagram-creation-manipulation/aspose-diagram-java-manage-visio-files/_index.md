@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram Java Tutorial&#58; Master Visio File Manipulation"
+title: "Aspose.Diagram Java Tutorial: Master Visio File Manipulation"
 description: "Learn how to automate and modify Microsoft Visio diagrams in Java using Aspose.Diagram. This guide covers loading, accessing, modifying shapes, and saving changes."
 date: "2025-06-06"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram Java&#58; Connect Shapes in Visio Diagrams (Tutorial)"
+title: "Aspose.Diagram Java: Connect Shapes in Visio Diagrams (Tutorial)"
 description: "Learn how to use Aspose.Diagram for Java to connect shapes in Visio diagrams with this comprehensive guide. Perfect for automating diagram workflows and enhancing productivity."
 date: "2025-06-06"
 weight: 1

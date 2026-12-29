@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram .NET&#58; Implement CompactTree Layout with Custom Directions"
+title: "Aspose.Diagram .NET: Implement CompactTree Layout with Custom Directions"
 description: "Learn how to implement CompactTree layouts in Aspose.Diagram for .NET, customize directions like DownThenRight and LeftThenDown, and enhance diagram readability."
 date: "2025-06-06"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Java Visio Diagrams with Aspose.Diagram&#58; Load and Retrieve Masters"
+title: "Java Visio Diagrams with Aspose.Diagram: Load and Retrieve Masters"
 description: "Learn how to use Aspose.Diagram for Java to load Visio diagrams and retrieve master shapes. Boost your application's diagram capabilities today!"
 date: "2025-06-06"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Automate Diagram Updates in Java with Aspose.Diagram&#58; A Complete Guide"
+title: "Automate Diagram Updates in Java with Aspose.Diagram: A Complete Guide"
 description: "Learn how to efficiently load, modify, and save diagrams using Aspose.Diagram for Java. Streamline your workflow and boost productivity by automating diagram manipulations."
 date: "2025-06-06"
 weight: 1

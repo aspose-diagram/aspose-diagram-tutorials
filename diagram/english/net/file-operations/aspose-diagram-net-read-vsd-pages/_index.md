@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram for .NET&#58; How to Read VSD Files and Count Pages"
+title: "Aspose.Diagram for .NET: How to Read VSD Files and Count Pages"
 description: "Learn how to use Aspose.Diagram for .NET to read VSD files and count pages efficiently. Ideal for automating Visio file management in your .NET applications."
 date: "2025-06-06"
 weight: 1

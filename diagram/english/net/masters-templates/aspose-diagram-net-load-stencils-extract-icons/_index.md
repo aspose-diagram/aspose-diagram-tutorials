@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram .NET&#58; Efficiently Load Stencils & Extract Icons"
+title: "Aspose.Diagram .NET: Efficiently Load Stencils & Extract Icons"
 description: "Learn how to use Aspose.Diagram for .NET to load stencil files and extract icons, enhancing your diagramming workflows with ease."
 date: "2025-06-06"
 weight: 1

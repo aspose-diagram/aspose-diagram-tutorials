@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram .NET&#58; Convert Visio to SVG with Custom Options"
+title: "Aspose.Diagram .NET: Convert Visio to SVG with Custom Options"
 description: "Learn how to use Aspose.Diagram .NET to convert Visio files into SVG format, ensuring compatibility across platforms. Discover customization options for fonts and page sizes."
 date: "2025-06-06"
 weight: 1

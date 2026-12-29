@@ -1,5 +1,5 @@
 ---
-title: "Enable Grid Visibility in .NET Visio with Aspose.Diagram&#58; A Developer's Guide"
+title: "Enable Grid Visibility in .NET Visio with Aspose.Diagram: A Developer's Guide"
 description: "Learn how to enable or disable grid lines in Visio documents using Aspose.Diagram for .NET. Enhance diagram precision and alignment effectively."
 date: "2025-06-06"
 weight: 1

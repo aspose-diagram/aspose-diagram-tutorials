@@ -1,5 +1,5 @@
 ---
-title: "Optimize Visio Diagrams in Java with Aspose.Diagram&#58; Load, Edit & Export"
+title: "Optimize Visio Diagrams in Java with Aspose.Diagram: Load, Edit & Export"
 description: "Learn to optimize Microsoft Visio diagrams using Aspose.Diagram for Java. This guide covers loading, editing, and exporting diagrams efficiently."
 date: "2025-06-06"
 weight: 1

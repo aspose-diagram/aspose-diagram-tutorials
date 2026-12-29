@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram Java&#58; Load & Modify VSD Files - Complete Guide"
+title: "Aspose.Diagram Java: Load & Modify VSD Files - Complete Guide"
 description: "Learn how to load, modify, and save Visio diagrams using Aspose.Diagram for Java. Automate diagram updates with this comprehensive guide."
 date: "2025-06-06"
 weight: 1

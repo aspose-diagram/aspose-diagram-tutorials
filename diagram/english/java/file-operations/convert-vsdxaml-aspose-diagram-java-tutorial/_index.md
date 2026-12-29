@@ -1,5 +1,5 @@
 ---
-title: "Convert VSD to XAML with Aspose.Diagram in Java&#58; A Comprehensive Guide"
+title: "Convert VSD to XAML with Aspose.Diagram in Java: A Comprehensive Guide"
 description: "Learn how to convert Visio files (VSD) to XAML using Aspose.Diagram for Java. Enhance your application's interactivity and visual appeal."
 date: "2025-06-06"
 weight: 1

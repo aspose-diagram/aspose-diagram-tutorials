@@ -1,5 +1,5 @@
 ---
-title: "Load Visio Diagrams in Java with Aspose.Diagram&#58; A Comprehensive Guide"
+title: "Load Visio Diagrams in Java with Aspose.Diagram: A Comprehensive Guide"
 description: "Learn how to load and manipulate Visio diagrams in Java using Aspose.Diagram. This guide covers setup, loading, and practical applications for seamless integration."
 date: "2025-06-06"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Automate Visio Diagrams with Aspose.Diagram .NET&#58; Load, Connect Shapes"
+title: "Automate Visio Diagrams with Aspose.Diagram .NET: Load, Connect Shapes"
 description: "Learn to automate loading and connecting shapes in Microsoft Visio diagrams using Aspose.Diagram for .NET. Perfect for developers seeking efficient diagram manipulation."
 date: "2025-06-06"
 weight: 1

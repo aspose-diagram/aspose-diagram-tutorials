@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram .NET&#58; Load VDX Files & Retrieve Masters - Step-by-Step Guide"
+title: "Aspose.Diagram .NET: Load VDX Files & Retrieve Masters - Step-by-Step Guide"
 description: "Learn how to load VDX files and retrieve master shapes using Aspose.Diagram for .NET. Master these skills with our step-by-step guide."
 date: "2025-06-06"
 weight: 1

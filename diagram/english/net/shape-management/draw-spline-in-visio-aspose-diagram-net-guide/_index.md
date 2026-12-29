@@ -1,5 +1,5 @@
 ---
-title: "How to Draw Splines in Visio with Aspose.Diagram .NET&#58; A Complete Guide"
+title: "How to Draw Splines in Visio with Aspose.Diagram .NET: A Complete Guide"
 description: "Learn how to effortlessly draw splines in Microsoft Visio using Aspose.Diagram for .NET. This step-by-step guide covers setup, spline creation, and saving your diagrams."
 date: "2025-06-06"
 weight: 1

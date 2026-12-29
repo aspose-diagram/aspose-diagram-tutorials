@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram Java Tutorial&#58; Load & Modify Visio Diagrams"
+title: "Aspose.Diagram Java Tutorial: Load & Modify Visio Diagrams"
 description: "Learn how to load, access, and modify Visio diagrams in Java using Aspose.Diagram. Enhance your data visualization with our step-by-step guide."
 date: "2025-06-06"
 weight: 1

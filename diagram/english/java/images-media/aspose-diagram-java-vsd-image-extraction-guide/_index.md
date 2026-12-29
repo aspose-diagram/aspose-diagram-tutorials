@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram Java&#58; Extract Images from VSD Files Tutorial"
+title: "Aspose.Diagram Java: Extract Images from VSD Files Tutorial"
 description: "Learn how to use Aspose.Diagram for Java to efficiently extract images from Visio files. Perfect for developers enhancing diagram automation."
 date: "2025-06-06"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Automate Visio Text Replacement with Aspose.Diagram for .NET&#58; A Developer's Guide"
+title: "Automate Visio Text Replacement with Aspose.Diagram for .NET: A Developer's Guide"
 description: "Streamline text updates in Visio diagrams using Aspose.Diagram for .NET. Learn how to automate replacements efficiently, ensuring accuracy and saving time."
 date: "2025-06-06"
 weight: 1

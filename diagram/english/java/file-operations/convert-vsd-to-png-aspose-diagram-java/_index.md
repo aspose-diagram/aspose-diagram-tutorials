@@ -1,5 +1,5 @@
 ---
-title: "Convert Visio VSD to PNG with Aspose.Diagram Java&#58; Step-by-Step Guide"
+title: "Convert Visio VSD to PNG with Aspose.Diagram Java: Step-by-Step Guide"
 description: "Learn how to convert Visio diagrams (VSD) to PNG images using Aspose.Diagram in Java. Follow this easy guide for seamless file operations and enhance cross-platform sharing."
 date: "2025-06-06"
 weight: 1

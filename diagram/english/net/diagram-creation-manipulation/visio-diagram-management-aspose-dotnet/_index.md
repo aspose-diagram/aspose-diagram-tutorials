@@ -1,5 +1,5 @@
 ---
-title: "Automate Visio Diagrams with Aspose.Diagram .NET&#58; Load, Connect & Glue Shapes"
+title: "Automate Visio Diagrams with Aspose.Diagram .NET: Load, Connect & Glue Shapes"
 description: "Master managing Visio diagrams using Aspose.Diagram for .NET. Learn how to load files, connect shapes, and check glue status efficiently."
 date: "2025-06-06"
 weight: 1

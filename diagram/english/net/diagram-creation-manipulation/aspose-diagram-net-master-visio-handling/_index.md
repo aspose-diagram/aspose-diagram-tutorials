@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram for .NET&#58; Check Master Presence & Convert Visio Files"
+title: "Aspose.Diagram for .NET: Check Master Presence & Convert Visio Files"
 description: "Learn how to check master presence by ID and convert Visio documents using Aspose.Diagram for .NET. Enhance your .NET applications with seamless Visio handling."
 date: "2025-06-06"
 weight: 1

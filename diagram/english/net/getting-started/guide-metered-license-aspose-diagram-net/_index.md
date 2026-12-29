@@ -1,5 +1,5 @@
 ---
-title: "Applying Metered License in Aspose.Diagram .NET&#58; A Complete Guide"
+title: "Applying Metered License in Aspose.Diagram .NET: A Complete Guide"
 description: "Learn how to apply a metered license in Aspose.Diagram for .NET, control usage limits, and ensure compliance with this comprehensive guide."
 date: "2025-06-06"
 weight: 1

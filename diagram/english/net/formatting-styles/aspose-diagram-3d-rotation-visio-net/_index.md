@@ -1,5 +1,5 @@
 ---
-title: "3D Rotation in Visio with Aspose.Diagram .NET&#58; Step-by-Step Guide"
+title: "3D Rotation in Visio with Aspose.Diagram .NET: Step-by-Step Guide"
 description: "Learn how to apply stunning 3D rotation effects to your Visio diagrams using Aspose.Diagram for .NET. Enhance presentations and visualizations effortlessly."
 date: "2025-06-06"
 weight: 1

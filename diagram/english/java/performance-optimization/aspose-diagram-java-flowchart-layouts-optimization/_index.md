@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram Java&#58; Optimize Flowchart Layouts with Visio"
+title: "Aspose.Diagram Java: Optimize Flowchart Layouts with Visio"
 description: "Automate and enhance flowchart layouts in Visio using Aspose.Diagram for Java. Learn to configure, apply, and save optimized diagrams efficiently."
 date: "2025-06-06"
 weight: 1

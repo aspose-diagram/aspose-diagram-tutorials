@@ -1,5 +1,5 @@
 ---
-title: "Java Base64 Encoding with Aspose.Diagram&#58; A Complete Guide"
+title: "Java Base64 Encoding with Aspose.Diagram: A Complete Guide"
 description: "Learn how to implement Base64 encoding in Java using the Aspose.Diagram library. Master character conversion, line splitting, and integrate these features into your projects."
 date: "2025-06-06"
 weight: 1

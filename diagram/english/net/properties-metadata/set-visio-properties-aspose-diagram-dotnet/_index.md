@@ -1,5 +1,5 @@
 ---
-title: "Automate Visio Properties with Aspose.Diagram .NET&#58; A Comprehensive Guide"
+title: "Automate Visio Properties with Aspose.Diagram .NET: A Comprehensive Guide"
 description: "Learn how to automate setting Visio properties like title and creator using Aspose.Diagram for .NET. Streamline document management and enhance workflow efficiency."
 date: "2025-06-06"
 weight: 1

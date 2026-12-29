@@ -1,5 +1,5 @@
 ---
-title: "Master Visio Diagrams&#58; Iterate Hyperlinks with Aspose.Diagram Java"
+title: "Master Visio Diagrams: Iterate Hyperlinks with Aspose.Diagram Java"
 description: "Learn how to efficiently iterate through hyperlinks in Visio diagrams using Aspose.Diagram for Java. Enhance your technical skills and automate document processing."
 date: "2025-06-06"
 weight: 1

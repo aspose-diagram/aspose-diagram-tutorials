@@ -1,5 +1,5 @@
 ---
-title: "Edit Visio Connector Geometry with Aspose.Diagram .NET&#58; A Comprehensive Guide"
+title: "Edit Visio Connector Geometry with Aspose.Diagram .NET: A Comprehensive Guide"
 description: "Learn how to programmatically edit connector geometry in Visio diagrams using Aspose.Diagram for .NET. Master connector customization and automation techniques efficiently."
 date: "2025-06-06"
 weight: 1

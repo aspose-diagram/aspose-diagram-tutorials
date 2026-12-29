@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram .NET Tutorial&#58; Manage Visio Page Visibility & Export to PDF"
+title: "Aspose.Diagram .NET Tutorial: Manage Visio Page Visibility & Export to PDF"
 description: "Learn how to use Aspose.Diagram for .NET to control Visio page visibility and export files to PDF. Ideal for developers seeking efficient document workflow automation."
 date: "2025-06-06"
 weight: 1

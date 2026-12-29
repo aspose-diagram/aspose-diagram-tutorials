@@ -1,5 +1,5 @@
 ---
-title: "Master Visio Diagrams with Aspose.Diagram for Java&#58; Load & Style"
+title: "Master Visio Diagrams with Aspose.Diagram for Java: Load & Style"
 description: "Learn how to load and style Visio diagrams using Aspose.Diagram for Java. This guide covers efficient diagram manipulation, custom styling, and key features."
 date: "2025-06-06"
 weight: 1

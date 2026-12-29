@@ -1,5 +1,5 @@
 ---
-title: "Shape Transformation in .NET Visio with Aspose.Diagram&#58; A Comprehensive Guide"
+title: "Shape Transformation in .NET Visio with Aspose.Diagram: A Comprehensive Guide"
 description: "Learn to transform and position shapes in Microsoft Visio files using Aspose.Diagram for .NET. Master shape manipulation techniques in your .NET applications."
 date: "2025-06-06"
 weight: 1

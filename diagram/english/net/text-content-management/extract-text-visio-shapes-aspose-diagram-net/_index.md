@@ -1,5 +1,5 @@
 ---
-title: "Extract Text from Visio Shapes with Aspose.Diagram .NET&#58; A Developer's Guide"
+title: "Extract Text from Visio Shapes with Aspose.Diagram .NET: A Developer's Guide"
 description: "Learn how to effortlessly extract plain text from Visio diagrams using Aspose.Diagram for .NET. This guide covers setup, extraction techniques, and practical applications."
 date: "2025-06-06"
 weight: 1

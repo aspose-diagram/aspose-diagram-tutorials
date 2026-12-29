@@ -1,5 +1,5 @@
 ---
-title: "Export Visio to SVG with Aspose.Diagram .NET&#58; A Step-by-Step Guide"
+title: "Export Visio to SVG with Aspose.Diagram .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently export specific Visio pages as SVGs using Aspose.Diagram .NET. This guide covers setup, customization options, and optimization for web use."
 date: "2025-06-06"
 weight: 1

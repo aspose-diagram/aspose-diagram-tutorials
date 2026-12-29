@@ -1,5 +1,5 @@
 ---
-title: "Automate Visio Theme Styles with Java&#58; Aspose.Diagram Tutorial"
+title: "Automate Visio Theme Styles with Java: Aspose.Diagram Tutorial"
 description: "Learn how to automate Visio theme styles using Aspose.Diagram for Java. This tutorial guides you through loading, modifying, and saving Visio files programmatically."
 date: "2025-06-06"
 weight: 1

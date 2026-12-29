@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram .NET&#58; Efficient Visio Shape Manipulation Guide"
+title: "Aspose.Diagram .NET: Efficient Visio Shape Manipulation Guide"
 description: "Learn how to automate Visio shape manipulation using Aspose.Diagram for .NET. This guide covers loading diagrams, accessing shapes, and managing connected elements."
 date: "2025-06-06"
 weight: 1

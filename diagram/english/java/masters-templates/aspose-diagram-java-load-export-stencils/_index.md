@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Diagram in Java&#58; Load and Export Stencil Icons Tutorial"
+title: "Master Aspose.Diagram in Java: Load and Export Stencil Icons Tutorial"
 description: "Learn how to use Aspose.Diagram for Java to load stencil files and export icons efficiently. Streamline your technical diagram workflows with this step-by-step guide."
 date: "2025-06-06"
 weight: 1

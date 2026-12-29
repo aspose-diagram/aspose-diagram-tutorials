@@ -1,5 +1,5 @@
 ---
-title: "Convert VSD to VDX with Aspose.Diagram for .NET&#58; A Developer's Guide"
+title: "Convert VSD to VDX with Aspose.Diagram for .NET: A Developer's Guide"
 description: "Learn how to convert Visio diagrams from VSD to VDX using Aspose.Diagram for .NET. This guide simplifies the process, enhancing compatibility and integration."
 date: "2025-06-06"
 weight: 1

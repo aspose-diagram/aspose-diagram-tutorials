@@ -1,5 +1,5 @@
 ---
-title: "Master Visio Diagrams with Aspose.Diagram for Java&#58; A Comprehensive Guide"
+title: "Master Visio Diagrams with Aspose.Diagram for Java: A Comprehensive Guide"
 description: "Learn how to manipulate Visio diagrams using Aspose.Diagram in Java. This guide covers loading, removing macros, and saving changes efficiently."
 date: "2025-06-06"
 weight: 1

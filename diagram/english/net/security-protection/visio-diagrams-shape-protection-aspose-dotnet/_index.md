@@ -1,5 +1,5 @@
 ---
-title: "Secure Visio Diagrams&#58; Implement Shape Protection with Aspose.Diagram .NET"
+title: "Secure Visio Diagrams: Implement Shape Protection with Aspose.Diagram .NET"
 description: "Learn how to protect shapes in your Visio diagrams using Aspose.Diagram .NET. This guide provides step-by-step instructions for locking shape properties and ensuring diagram integrity."
 date: "2025-06-06"
 weight: 1

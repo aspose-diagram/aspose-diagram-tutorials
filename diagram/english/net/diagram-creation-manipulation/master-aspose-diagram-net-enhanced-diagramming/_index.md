@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram .NET Tutorial&#58; Master Diagram Creation and Manipulation"
+title: "Aspose.Diagram .NET Tutorial: Master Diagram Creation and Manipulation"
 description: "Learn how to master Aspose.Diagram .NET for enhanced diagramming. Add masters, shapes, and streamline workflows with precise control."
 date: "2025-06-06"
 weight: 1

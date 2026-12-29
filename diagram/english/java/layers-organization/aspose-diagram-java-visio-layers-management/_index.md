@@ -1,5 +1,5 @@
 ---
-title: "Create & Manage Visio Layers with Aspose.Diagram Java&#58; A Comprehensive Guide"
+title: "Create & Manage Visio Layers with Aspose.Diagram Java: A Comprehensive Guide"
 description: "Learn how to create, manage, and organize layers in Microsoft Visio using Aspose.Diagram for Java. Streamline your diagram workflows efficiently."
 date: "2025-06-06"
 weight: 1

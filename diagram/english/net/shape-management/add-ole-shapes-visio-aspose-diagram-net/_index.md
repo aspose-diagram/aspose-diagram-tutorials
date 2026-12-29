@@ -1,5 +1,5 @@
 ---
-title: "Add OLE Shapes to Visio with Aspose.Diagram .NET&#58; A Comprehensive Guide"
+title: "Add OLE Shapes to Visio with Aspose.Diagram .NET: A Comprehensive Guide"
 description: "Learn how to seamlessly integrate Word, Excel, and PowerPoint as OLE shapes in Visio using Aspose.Diagram .NET. Enhance your diagrams with this detailed tutorial."
 date: "2025-06-06"
 weight: 1

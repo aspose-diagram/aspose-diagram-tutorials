@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram Java&#58; Set Custom Font Directories & Save as PDF"
+title: "Aspose.Diagram Java: Set Custom Font Directories & Save as PDF"
 description: "Learn how to configure custom font directories and save Visio diagrams as PDFs using Aspose.Diagram for Java. Optimize your document workflows with this comprehensive guide."
 date: "2025-06-06"
 weight: 1

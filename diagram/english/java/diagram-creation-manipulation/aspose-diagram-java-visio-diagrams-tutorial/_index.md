@@ -1,5 +1,5 @@
 ---
-title: "Automate Visio Diagrams with Aspose.Diagram Java&#58; Load, Modify & Export"
+title: "Automate Visio Diagrams with Aspose.Diagram Java: Load, Modify & Export"
 description: "Learn to automate and manage Visio diagrams using Aspose.Diagram for Java. This guide covers loading, modifying page visibility, and exporting as HTML."
 date: "2025-06-06"
 weight: 1

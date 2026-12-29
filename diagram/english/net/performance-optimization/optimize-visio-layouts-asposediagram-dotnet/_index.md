@@ -1,5 +1,5 @@
 ---
-title: "Optimize Visio Diagrams with Aspose.Diagram in .NET&#58; A Complete Guide"
+title: "Optimize Visio Diagrams with Aspose.Diagram in .NET: A Complete Guide"
 description: "Learn how to efficiently manage and optimize Visio layouts using Aspose.Diagram for .NET. Enhance your diagram manipulation skills today!"
 date: "2025-06-06"
 weight: 1

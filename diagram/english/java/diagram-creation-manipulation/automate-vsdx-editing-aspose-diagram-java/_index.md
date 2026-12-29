@@ -1,5 +1,5 @@
 ---
-title: "Automate VSDX Editing with Aspose.Diagram for Java&#58; A Comprehensive Guide"
+title: "Automate VSDX Editing with Aspose.Diagram for Java: A Comprehensive Guide"
 description: "Learn how to automate Visio diagram editing using Aspose.Diagram for Java. This guide covers loading, manipulating, and saving VSDX files efficiently."
 date: "2025-06-06"
 weight: 1

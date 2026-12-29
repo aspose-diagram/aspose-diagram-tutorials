@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram for Java&#58; Load & Save Visio Diagrams (Tutorial)"
+title: "Aspose.Diagram for Java: Load & Save Visio Diagrams (Tutorial)"
 description: "Learn to manage and automate Visio files with Aspose.Diagram for Java. This tutorial covers loading, configuring save options, and saving Visio diagrams efficiently."
 date: "2025-06-06"
 weight: 1

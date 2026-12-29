@@ -1,5 +1,5 @@
 ---
-title: "Java Guide&#58; Extract Font Info from Visio Files with Aspose.Diagram"
+title: "Java Guide: Extract Font Info from Visio Files with Aspose.Diagram"
 description: "Learn how to load and retrieve font information from Visio files using Aspose.Diagram for Java. Perfect for developers needing advanced text management in technical applications."
 date: "2025-06-06"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Customize Visio Headers/Footers with Aspose.Diagram in Java&#58; A Comprehensive Guide"
+title: "Customize Visio Headers/Footers with Aspose.Diagram in Java: A Comprehensive Guide"
 description: "Learn how to effortlessly customize headers and footers in Visio diagrams using Aspose.Diagram for Java. Enhance your documents programmatically with dynamic content, styling options, and seamless integration."
 date: "2025-06-06"
 weight: 1

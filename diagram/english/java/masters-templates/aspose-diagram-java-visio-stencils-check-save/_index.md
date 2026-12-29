@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram Java&#58; Efficiently Check & Save Visio Stencil Masters"
+title: "Aspose.Diagram Java: Efficiently Check & Save Visio Stencil Masters"
 description: "Learn how to use Aspose.Diagram for Java to effortlessly check and save Visio stencil masters. Streamline your workflow with practical tips on managing Visio files."
 date: "2025-06-06"
 weight: 1

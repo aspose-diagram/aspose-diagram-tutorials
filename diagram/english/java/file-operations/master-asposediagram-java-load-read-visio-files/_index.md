@@ -1,5 +1,5 @@
 ---
-title: "Learn Aspose.Diagram for Java&#58; Load & Read Visio Files"
+title: "Learn Aspose.Diagram for Java: Load & Read Visio Files"
 description: "Master loading and reading Visio files with Aspose.Diagram for Java. Learn how to access pages, shapes, and user-defined cells in your diagrams."
 date: "2025-06-06"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram .NET&#58; Export Visio Shapes to SVG with Ease"
+title: "Aspose.Diagram .NET: Export Visio Shapes to SVG with Ease"
 description: "Learn how to efficiently load and export specific Visio shapes as SVG using Aspose.Diagram in a .NET environment. Streamline your document workflows today!"
 date: "2025-06-06"
 weight: 1

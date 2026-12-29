@@ -1,5 +1,5 @@
 ---
-title: "Automate Diagram Creation in .NET with Aspose.Diagram&#58; A Comprehensive Guide"
+title: "Automate Diagram Creation in .NET with Aspose.Diagram: A Comprehensive Guide"
 description: "Learn to automate diagram creation and manipulation in .NET applications using Aspose.Diagram. This guide covers adding shapes, inserting text, and saving diagrams efficiently."
 date: "2025-06-06"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Convert VSD to SVG with Aspose.Diagram Java&#58; A Step-by-Step Guide"
+title: "Convert VSD to SVG with Aspose.Diagram Java: A Step-by-Step Guide"
 description: "Learn how to efficiently convert Visio diagrams (VSD) into scalable vector graphics (SVG) using Aspose.Diagram for Java. Streamline your workflow and enhance web integration."
 date: "2025-06-06"
 weight: 1

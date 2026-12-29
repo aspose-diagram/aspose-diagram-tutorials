@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Diagram Java&#58; Create Compact Tree Layouts in Visio Diagrams"
+title: "Aspose.Diagram Java: Create Compact Tree Layouts in Visio Diagrams"
 description: "Learn how to load and arrange Visio diagrams using Aspose.Diagram for Java with a compact tree layout. Enhance your technical presentations effectively."
 date: "2025-06-06"
 weight: 1
